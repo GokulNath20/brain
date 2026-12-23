@@ -195,6 +195,9 @@ for (const [name, width, height] of [['phone', 390, 844], ['tablet', 820, 1180],
       expect(p.y).toBeGreaterThan(60);
       expect(p.y).toBeLessThan(height - 60);
     }
+    // Nothing may cover the header buttons.
+    await page.getByRole('button', { name: 'Take the tour' }).click({ trial: true, timeout: 5000 });
+    await page.getByRole('button', { name: 'Show as a list' }).click({ trial: true, timeout: 5000 });
     if (width < 900) {
       await page.getByRole('button', { name: 'Areas' }).click();
       await expect(page.getByRole('complementary', { name: 'Browse' })).toContainText('Knowledge areas');
