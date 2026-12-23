@@ -4,6 +4,21 @@ import { buildLayouts } from './layout';
 export const hubId = (cluster: string) => `cluster:${cluster}`;
 export const isTechnology = (t: string) => t === 'technology' || t === 'tool';
 
+/**
+ * Leaves out nodes marked `hidden`. Hiding a project also hides everything the website only mentions in
+ * that project's section, such as the services it alone uses, and every connection that touches them.
+ */
+export function visibleOnly(nodes: NodeInput[], connections: ConnectionInput[]) {
+  const sections = new Set(nodes.filter((n) => n.hidden && n.type === 'project').map((n) => n.evidence.section));
+  const shown = nodes.filter((n) => !n.hidden && !sections.has(n.evidence.section));
+  const ids = new Set(shown.map((n) => n.id)), known = new Set(nodes.map((n) => n.id));
+  return {
+    nodes: shown,
+    // A connection to an id that never existed is a mistake, so it is kept for buildGraph to report.
+    connections: connections.filter((c) => !sections.has(c.evidence.section) && [c.source, c.target].every((id) => ids.has(id) || !known.has(id))),
+  };
+}
+
 /** Turns the hand-written dataset into the graph the app renders. Throws on anything inconsistent. */
 export function buildGraph(clusters: ClusterInput[], inputs: NodeInput[], connections: ConnectionInput[]): GraphData {
   const color = new Map<string, string>(clusters.map((c) => [c.id, c.color]));

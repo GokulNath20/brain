@@ -83,6 +83,10 @@
       {
         "label": "Website",
         "url": "https://fintellium.com"
+      },
+      {
+        "label": "Join early access",
+        "url": "https://www.gnvspace.com/#fintellium-early-access"
       }
     ],
     "meta": {
@@ -94,11 +98,12 @@
         "A 0–100 financial health score, recurring subscription detection and smart notifications for budgets, bills and recaps",
         "In-app Pro subscription with local pricing, 24 languages, multi-currency conversion and biometric unlock"
       ],
-      "status": "Early access"
+      "status": "Open for early access"
     }
   },
   {
     "id": "malamap",
+    "hidden": true,
     "name": "Malamap",
     "type": "project",
     "kind": "Personal product",

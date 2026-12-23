@@ -28,6 +28,8 @@ export interface NodeMeta {
 /** What you write in data/nodes/*.json. */
 export interface NodeInput {
   id: string;
+  /** Set to true to keep a node in the data but leave it out of the site. */
+  hidden?: boolean;
   name: string;
   type: Exclude<NodeType, 'cluster'>;
   kind: string;
@@ -52,7 +54,7 @@ export interface ConnectionInput {
 export interface ClusterInput { id: ClusterId; name: string; color: string; description: string }
 
 /** The built node: the input plus everything derived from the connections. */
-export interface GraphNode extends Omit<NodeInput, 'type' | 'evidence'> {
+export interface GraphNode extends Omit<NodeInput, 'type' | 'evidence' | 'hidden'> {
   type: NodeType;
   evidence?: Evidence;
   color: string;

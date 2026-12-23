@@ -1,5 +1,5 @@
 [image: Fintellium app icon] Fintellium
-Personal product · Fintech · Early access
+Personal product · Fintech · Open for early access
 React Native app & Supabase backend
 AI money assistant for iOS and Android that helps people track spending, plan budgets and goals, and ask questions about their finances. Free to use, with a locally priced Pro subscription, in 24 languages and 160+ currencies.
 What I built
@@ -22,4 +22,29 @@ AI
 In-app subscriptions
 i18n
 Maestro
-Visit website (link: https://fintellium.com) Google Play Coming soon App Store Coming soon
+Join early access Visit website (link: https://fintellium.com) Google Play Coming soon App Store Coming soon
+Help test Fintellium before it launches
+Anyone can join. It’s free, and only takes a few minutes every day or two. Follow the steps for your phone.
+Android
+Use the same Google account as your Play Store for all 3 steps.
+1 Join the testers group
+Join group (link: https://groups.google.com/g/fintelliumtesters)
+2 Sign up as a tester
+Become a tester (link: https://play.google.com/apps/testing/com.fintellium.app)
+3 Install the app and create your account
+Open Google Play (link: https://play.google.com/store/apps/details?id=com.fintellium.app)
+Before you confirm Pro, the payment screen should show “Test card, always approves”. If you see your own card or any other real payment method, please stop and email me a screenshot.
+iPhone
+Testing on iPhone goes through TestFlight, Apple’s free app for trying apps early.
+1 Install Apple’s free TestFlight app
+Get TestFlight (link: https://apps.apple.com/app/testflight/id899247664)
+2 Open this on your iPhone, then tap Accept and Install
+Join the test (link: https://testflight.apple.com/join/apZsYaNE)
+3 Open Fintellium and create your account
+What to test
+Add your expenses as you spend
+Try budgets, receipt scan and the AI chat
+Try Pro for free, as test purchases aren’t charged
+For how long
+Please keep the app installed and test it for at least 2 weeks. If you like it, you’re welcome to keep using it.
+Stuck, or noticed anything? Email me (link: mailto:gkvina20@gmail.com?subject=Fintellium%20early%20access) . Thank you so much!

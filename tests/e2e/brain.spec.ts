@@ -1,4 +1,7 @@
+import { readFileSync } from 'node:fs';
 import { expect, test, type Page } from '@playwright/test';
+
+const { stats } = JSON.parse(readFileSync('src/generated/graph.json', 'utf8')) as { stats: { projects: number } };
 
 interface Point { x: number; y: number; r: number; visible: boolean }
 interface Probe {
@@ -39,7 +42,7 @@ const state = (page: Page) => page.evaluate(() => { const { selected, selectedEd
 test('opens on the brain with counted statistics', async ({ page }) => {
   await open(page);
   await expect(page).toHaveTitle(/Gokul Nath Vina/);
-  await expect(page.getByTestId('stats')).toContainText('Projects15');
+  await expect(page.getByTestId('stats')).toContainText(`Projects${stats.projects}`);
   expect((await state(page)).mode).toBe('brain');
 });
 
@@ -64,7 +67,7 @@ test('hovering lights a neuron, clicking opens it', async ({ page }) => {
 
 test('clicking a connection explains it', async ({ page }) => {
   await open(page, '&mode=projects');
-  await settled(page, 'malamap');
+  await settled(page, 'fintellium');
   const id = 'fintellium~supabase';
   const spot = await page.evaluate((e) => {
     const names = [0.5, 0.45, 0.55, 0.4, 0.6, 0.35, 0.65, 0.3, 0.7];
@@ -103,7 +106,7 @@ test('every mode opens and shows its own list', async ({ page }) => {
   const go = (name: string) => page.getByRole('navigation', { name: 'Ways to explore' }).getByRole('button', { name }).click();
   const list = page.getByRole('complementary', { name: 'Browse' });
   await go('Projects');
-  await expect(list.getByRole('listitem')).toHaveCount(15);
+  await expect(list.getByRole('listitem')).toHaveCount(stats.projects);
   await go('Skills');
   await expect(list).toContainText('Agentic development');
   await go('Timeline');

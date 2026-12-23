@@ -48,6 +48,10 @@ You only edit JSON. Layouts, colours, counts, search and links between related i
 3. Connect it in `data/connections.json`. `strength` is 1 when two things are listed together, 2 when one names the other in a list or stack, and 3 when the website describes the relationship.
 4. Run `npm test`. It checks the quotes, the references and the layouts.
 
+### Hide something for now
+
+Add `"hidden": true` to a node in `data/nodes/`. It stays in the data but not on the site. Hiding a project also hides whatever the website only mentions in that project's section. Remove the line to bring it all back.
+
 ## Run it
 
 Needs Node 22 or newer.

@@ -1,8 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { readDataset, readSources } from '../../scripts/dataset';
+import { buildGraph, visibleOnly } from '@/graph/build';
 import { graph } from '@/graph/graph';
 
 const { nodes, connections, clusters } = readDataset();
+const shown = visibleOnly(nodes, connections);
 const sources = readSources();
 const has = (section: string, quote: string) => sources.get(section)?.includes(quote.replace(/\s+/g, ' ')) ?? false;
 
@@ -29,17 +31,31 @@ describe('every fact comes from gnvspace.com', () => {
   });
   it('only links to addresses that appear on the website', () => {
     const all = [...sources.values()].join(' ');
-    const missing = nodes.flatMap((n) => n.urls ?? []).map((u) => u.url).filter((u) => !all.includes(u) && !all.includes(u.replace('https://www.gnvspace.com', '')) && u !== 'https://github.com/GokulNath20');
+    const missing = nodes.flatMap((n) => n.urls ?? []).map((u) => u.url).filter((u) => !all.includes(u) && !all.includes(u.replace(/^https:\/\/www\.gnvspace\.com(\/(?=#))?/, '')) && u !== 'https://github.com/GokulNath20');
     expect(missing).toEqual([]);
+  });
+});
+
+describe('hiding a project with a flag', () => {
+  const flagged = (hidden: boolean) => nodes.map((n) => (n.id === 'malamap' ? { ...n, hidden } : n));
+  it('leaves no trace of it, or of what only it uses', () => {
+    const v = visibleOnly(flagged(true), connections), text = JSON.stringify(buildGraph(clusters, v.nodes, v.connections));
+    expect(text).not.toMatch(/malamap|pasar malam|azure-sql|Entra/i);
+    expect(v.nodes.some((n) => n.id === 'azure-devops')).toBe(true);
+  });
+  it('brings everything back when the flag is off', () => {
+    const v = visibleOnly(flagged(false), connections);
+    expect(v.nodes).toHaveLength(nodes.length);
+    expect(v.connections).toHaveLength(connections.length);
   });
 });
 
 describe('the built graph', () => {
   it('counts its statistics from the data', () => {
-    const count = (t: string) => nodes.filter((n) => n.type === t).length;
+    const count = (t: string) => shown.nodes.filter((n) => n.type === t).length;
     expect(graph.stats).toEqual({
       projects: count('project'), skills: count('skill'), technologies: count('technology'), tools: count('tool'), concepts: count('concept'),
-      milestones: count('milestone'), connections: connections.length, clusters: clusters.length,
+      milestones: count('milestone'), connections: shown.connections.length, clusters: clusters.length,
     });
   });
   it('gives every node a colour, a description and valid references', () => {
