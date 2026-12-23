@@ -1,2 +1,2 @@
-03.4 Games I built
+Games I built
 They all play right in your browser, with nothing to install.

@@ -28,7 +28,7 @@ It works with a mouse, touch or keyboard, respects reduced motion, and shows eve
 
 You only edit JSON. Layouts, colours, counts, search and links between related items are worked out from it.
 
-1. If the website text changed, update the matching file in `data/source/`.
+1. If the website changed, run `npm run sync -- <path to the website repo>` to refresh `data/source/`. A new project also needs a line in `data/sections.json` with the words its section starts with.
 2. Add a neuron to the right file in `data/nodes/`:
 
    ```json

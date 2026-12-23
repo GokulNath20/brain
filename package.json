@@ -9,6 +9,7 @@
   },
   "scripts": {
     "graph": "tsx scripts/build-graph.ts",
+    "sync": "tsx scripts/sync-source.mts",
     "predev": "npm run graph",
     "dev": "next dev",
     "prebuild": "npm run graph",

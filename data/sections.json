@@ -1,0 +1,23 @@
+{
+  "home": "## Home",
+  "about": "## About",
+  "journey": "## Journey",
+  "work-overview": "## Work and projects",
+  "go-daikin": "[image: Go Daikin app icon]",
+  "my-acson": "[image: MY Acson app icon]",
+  "fintellium": "[image: Fintellium app icon]",
+  "malamap": "[image: Malamap app icon]",
+  "glucose-dashboard": "Glucose monitoring dashboard\nPersonal project",
+  "rn-diagnostics": "react-native-diagnostics\nOpen-source",
+  "mobile-maths": "[image: Mobile Maths app icon]",
+  "taste-of-tamil-nadu": "[image: Taste of Tamil Nadu app icon]",
+  "games-overview": "Games I built",
+  "ultimate-3d-racing": "3D racing · Plays",
+  "kapcai-rush": "3D endless rider",
+  "haven": "Open 3D world",
+  "neon-snake": "Browser game · Play in one",
+  "skills": "## Skills",
+  "ai": "## AI experience",
+  "experience": "## Experience",
+  "-end": "## Contact"
+}
