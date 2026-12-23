@@ -1,0 +1,13 @@
+01 About me
+Who I am
+[image: Portrait of Gokul Nath Vina]
+Gokul Nath Vina React Native Developer React Native AI agent dev
+I'm a React Native Developer with 3+ years of building and shipping production mobile apps for Android and iOS in TypeScript. I work across the whole product: I build the frontend, from UI and state management to offline data, and I connect it to backend services on Firebase, Supabase and AWS. When a feature needs platform-side work, I go into native Android (Java, Kotlin) and iOS (Swift, Objective-C).
+I've delivered features end to end in live consumer apps, kept them current through React Native platform upgrades, and looked after their CI/CD and releases on the App Store, Google Play and AppGallery.
+I'm also building Fintellium , an AI money assistant app, and I maintain an open-source React Native library on npm. I'm AWS certified as a Cloud Practitioner (link: https://www.credly.com/badges/6e5fccea-5564-438a-a0f9-42da1413a459/public_url) and AI Practitioner (link: https://www.credly.com/badges/07a7bd01-d40a-4a4f-82dd-fbb48dc766fb) , and I work with AI agents such as Claude Code and GitHub Copilot every day, connected through MCP and A2A, to ship faster without cutting quality.
+React Native Production apps for Android & iOS, New Architecture
+Native Android & iOS Java, Kotlin, Swift, Objective-C, BLE & platform APIs
+Frontend & UI Figma-to-code, design systems, state & offline data
+Backend & cloud Firebase, Supabase, AWS serverless, Node.js & REST APIs
+AI agents Agentic coding, MCP & A2A, Claude Code, Copilot, AWS AI certified
+Release workflows CI/CD and App Store, Play & AppGallery releases

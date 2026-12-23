@@ -1,0 +1,17 @@
+[image: Malamap app icon] Malamap
+Personal product · In development
+React Native app & Microsoft Azure backend
+Find tonight’s pasar malam, bazaars and night markets nearby, and see which stalls are there. Built as a cross-platform app on a full Microsoft Azure backend.
+What I’m building
+Tonight and map views of nearby markets, with opening days and hours
+Market pages with the stalls that trade there, plus a space for traders
+Sign-in with Microsoft Entra External ID, data in Azure SQL and Blob Storage, maps from Azure Maps, an API on Azure Functions and push through Notification Hubs
+React Native
+TypeScript
+Azure Functions
+Azure SQL
+Entra External ID
+Blob Storage
+Azure Maps
+Notification Hubs
+Google Play Coming soon App Store Coming soon

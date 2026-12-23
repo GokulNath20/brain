@@ -1,0 +1,25 @@
+[image: Fintellium app icon] Fintellium
+Personal product · Fintech · Early access
+React Native app & Supabase backend
+AI money assistant for iOS and Android that helps people track spending, plan budgets and goals, and ask questions about their finances. Free to use, with a locally priced Pro subscription, in 24 languages and 160+ currencies.
+What I built
+AI-powered assistant that answers plain-language money questions using the user’s own data, runs “what if” checks on a purchase or loan, and drafts budgets, goals and expenses for them to confirm
+Capture in seconds by voice, receipt scan or keypad, on an offline-first data layer that syncs to Supabase with secure, per-user access
+Budgets that track spending pace, savings goals with monthly targets, six-month cash-flow reports and PDF/CSV export
+A 0–100 financial health score, recurring subscription detection and smart notifications for budgets, bills and recaps
+Gold and silver prices per gram, a stock watchlist on any exchange and local market headlines
+In-app Pro subscription with local pricing, 24 languages, multi-currency conversion and biometric unlock
+[image: ]
+iOS & Android
+24 languages
+160+ currencies
+React Native
+TypeScript
+Supabase
+Zustand
+MMKV
+AI
+In-app subscriptions
+i18n
+Maestro
+Visit website (link: https://fintellium.com) Google Play Coming soon App Store Coming soon

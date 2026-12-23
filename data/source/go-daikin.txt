@@ -1,0 +1,18 @@
+[image: Go Daikin app icon] Go Daikin
+Daikin Malaysia
+React Native · Features, fixes & releases
+Production IoT app for controlling Daikin air conditioners. I worked on the existing React Native codebase, shipping features, upgrading the platform and keeping the app stable in stores.
+My contribution
+Delivered features end to end, including secure sign-in, indoor environment monitoring, multi-language support, geofencing and push notifications
+Built Bluetooth and Wi-Fi connectivity for pairing and controlling air conditioners
+Kept the apps current through React Native platform upgrades, with stable builds across iOS, Android and Huawei devices
+Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery
+React Native
+TypeScript
+BLE
+IoT
+AWS
+Firebase
+HMS
+i18n
+App Store (link: https://apps.apple.com/my/app/go-daikin/id1478702563) Google Play (link: https://play.google.com/store/apps/details?id=my.com.daikin.app)

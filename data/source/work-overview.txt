@@ -1,0 +1,4 @@
+03 Featured work
+Apps I've built and contributed to
+Go Daikin and MY Acson, the live consumer IoT apps I worked on at Daikin Malaysia — plus other apps I built and personal projects, including an open-source React Native library on npm and browser games.
+03.1 Previous work · Production apps at Daikin Malaysia

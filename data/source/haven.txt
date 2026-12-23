@@ -1,0 +1,14 @@
+Open 3D world · Plays in your browser
+HAVEN
+A countryside world I built from scratch for the web. Name your couple, then explore a lakeside home, a busy little town and an airfield, through day and night, sun and rain.
+Fly a jet or a helicopter
+Cars that really crash
+A town that lives
+Movie night on the sofa
+three.js
+WebGPU
+TSL shaders
+Custom physics
+Web Audio
+Vite
+Enter HAVEN (link: https://www.havenworld.gnvspace.com) Best on a computer with a keyboard and mouse.

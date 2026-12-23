@@ -1,0 +1,15 @@
+Glucose monitoring dashboard
+Personal project · Health tech
+Ottai CGM · Nightscout · Web dashboard
+A personal dashboard for continuous glucose monitor (CGM) data. Readings from the Ottai CGM app flow into a self-hosted Nightscout server and appear in my own web dashboard. It lets family keep an eye on readings from any device, makes highs and lows easy to spot at a glance, and turns weeks of data into a clear PDF report to bring to doctor visits.
+Readings blurred for privacy What I built
+Connected the Ottai app to a self-hosted Nightscout instance on Railway, backed by MongoDB
+Built a custom web dashboard on top of the Nightscout data for clear, at-a-glance trends
+Automated PDF report extraction so readings can be reviewed and shared easily
+Nightscout
+Railway
+MongoDB
+REST APIs
+Dashboard
+PDF reports
+Ottai official site (link: https://ottai.com)

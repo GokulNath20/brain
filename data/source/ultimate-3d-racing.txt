@@ -1,0 +1,10 @@
+3D racing · Plays in your browser
+Ultimate 3D Racing
+Race AI rivals across ten circuits, from a rainy neon city to a snowbound mountain pass. Six cars that each drive differently, with drifting, nitro, slipstreaming and a career to build.
+WASD or arrow keys to drive, Space to drift, Shift for nitro. Touch controls on phones.
+React
+TypeScript
+three.js
+Rapier physics
+Web Audio
+Play Ultimate 3D Racing (link: /ultimate-3d-racing/)

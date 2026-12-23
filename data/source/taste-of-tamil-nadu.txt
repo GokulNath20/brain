@@ -1,0 +1,14 @@
+[image: Taste of Tamil Nadu app icon] Taste of Tamil Nadu
+Independent project · Restaurant
+React Native · Mobile developer
+Cross-platform app for a South Indian restaurant brand — menu discovery, table reservations and promotions.
+What I built
+Menu browsing with categories and dietary filters
+Table reservation flow
+Promotions, location and opening hours, and light/dark themes
+React Native
+TypeScript
+iOS
+Android
+Jest
+View on GitHub (link: https://github.com/GokulNath20/TasteOfTamilNadu-MobileApp)

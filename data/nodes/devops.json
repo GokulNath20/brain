@@ -1,0 +1,333 @@
+[
+  {
+    "id": "app-releases",
+    "name": "App store releases",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "devops",
+    "importance": 0.75,
+    "description": "Releases across three stores.",
+    "evidence": {
+      "section": "skills",
+      "quote": "App Store, Play Store & AppGallery releases"
+    }
+  },
+  {
+    "id": "ci-cd",
+    "name": "CI/CD",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "devops",
+    "importance": 0.65,
+    "description": "Automated builds and releases.",
+    "evidence": {
+      "section": "experience",
+      "quote": "Maintained CI/CD pipelines"
+    }
+  },
+  {
+    "id": "github-actions",
+    "name": "GitHub Actions",
+    "type": "tool",
+    "kind": "CI/CD",
+    "cluster": "devops",
+    "importance": 0.45,
+    "description": "Automated checks and builds on GitHub.",
+    "evidence": {
+      "section": "skills",
+      "quote": "GitHub Actions"
+    }
+  },
+  {
+    "id": "bitrise",
+    "name": "Bitrise",
+    "type": "tool",
+    "kind": "CI/CD",
+    "cluster": "devops",
+    "importance": 0.45,
+    "description": "Mobile build and release pipelines.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Bitrise CI/CD"
+    }
+  },
+  {
+    "id": "azure-devops",
+    "name": "Azure DevOps",
+    "type": "tool",
+    "kind": "CI/CD",
+    "cluster": "devops",
+    "importance": 0.25,
+    "description": "Connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Bitrise Azure DevOps"
+    }
+  },
+  {
+    "id": "fastlane",
+    "name": "Fastlane",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "devops",
+    "importance": 0.25,
+    "description": "Release automation, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Huawei AppGallery Fastlane Sentry"
+    }
+  },
+  {
+    "id": "firebase-app-distribution",
+    "name": "Firebase App Distribution",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "devops",
+    "importance": 0.3,
+    "description": "Sends test builds to testers.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Firebase App Distribution"
+    }
+  },
+  {
+    "id": "app-store-connect",
+    "name": "App Store Connect",
+    "type": "tool",
+    "kind": "App store",
+    "cluster": "devops",
+    "importance": 0.4,
+    "description": "Releases for iPhone and iPad.",
+    "evidence": {
+      "section": "ai",
+      "quote": "App Store Connect"
+    }
+  },
+  {
+    "id": "google-play",
+    "name": "Google Play Console",
+    "type": "tool",
+    "kind": "App store",
+    "cluster": "devops",
+    "importance": 0.4,
+    "description": "Releases for Android.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Google Play Console"
+    }
+  },
+  {
+    "id": "appgallery",
+    "name": "Huawei AppGallery",
+    "type": "tool",
+    "kind": "App store",
+    "cluster": "devops",
+    "importance": 0.35,
+    "description": "Releases for Huawei devices.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Huawei AppGallery"
+    }
+  },
+  {
+    "id": "staged-rollouts",
+    "name": "Feature flags & staged rollouts",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "devops",
+    "importance": 0.4,
+    "description": "Releasing to a few users first, then to everyone.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Feature flags & staged rollouts"
+    }
+  },
+  {
+    "id": "rn-upgrades",
+    "name": "React Native upgrades",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "devops",
+    "importance": 0.5,
+    "description": "Keeping production apps current through platform upgrades.",
+    "evidence": {
+      "section": "skills",
+      "quote": "React Native version upgrades"
+    }
+  },
+  {
+    "id": "monitoring",
+    "name": "Monitoring & observability",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "devops",
+    "importance": 0.5,
+    "description": "Seeing errors, crashes and slowdowns before users report them.",
+    "evidence": {
+      "section": "experience",
+      "quote": "Evaluated monitoring and observability tools to improve app reliability"
+    }
+  },
+  {
+    "id": "sentry",
+    "name": "Sentry",
+    "type": "tool",
+    "kind": "Monitoring",
+    "cluster": "devops",
+    "importance": 0.4,
+    "description": "Error monitoring, performance and logs.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Sentry (error monitoring, performance, logs)"
+    }
+  },
+  {
+    "id": "crashlytics",
+    "name": "Crashlytics",
+    "type": "tool",
+    "kind": "Monitoring",
+    "cluster": "devops",
+    "importance": 0.3,
+    "description": "Crash reports.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Crashlytics · Datadog"
+    }
+  },
+  {
+    "id": "datadog",
+    "name": "Datadog",
+    "type": "tool",
+    "kind": "Monitoring",
+    "cluster": "devops",
+    "importance": 0.35,
+    "description": "Monitoring and observability.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Crashlytics · Datadog"
+    }
+  },
+  {
+    "id": "testing",
+    "name": "Testing",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "devops",
+    "importance": 0.6,
+    "description": "Tests decide what ships, including code written by AI agents.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Jest · Maestro · on-device debugging"
+    }
+  },
+  {
+    "id": "jest",
+    "name": "Jest",
+    "type": "tool",
+    "kind": "Testing",
+    "cluster": "devops",
+    "importance": 0.4,
+    "description": "Unit tests, used in the diagnostics library and Taste of Tamil Nadu.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Jest · Maestro · on-device debugging"
+    }
+  },
+  {
+    "id": "maestro",
+    "name": "Maestro",
+    "type": "tool",
+    "kind": "Testing",
+    "cluster": "devops",
+    "importance": 0.3,
+    "description": "Whole-app tests, used in Fintellium.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Jest · Maestro · on-device debugging"
+    }
+  },
+  {
+    "id": "playwright",
+    "name": "Playwright",
+    "type": "tool",
+    "kind": "Testing",
+    "cluster": "devops",
+    "importance": 0.3,
+    "description": "Browser tests, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Playwright"
+    }
+  },
+  {
+    "id": "code-review",
+    "name": "Git & code review",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "devops",
+    "importance": 0.5,
+    "description": "Reviewing changes, whether people or agents wrote them.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Git & code review"
+    }
+  },
+  {
+    "id": "github",
+    "name": "GitHub",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "devops",
+    "importance": 0.45,
+    "description": "Where the code lives, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "GitHub Figma Xcode"
+    },
+    "urls": [
+      {
+        "label": "GitHub profile",
+        "url": "https://github.com/GokulNath20"
+      }
+    ]
+  },
+  {
+    "id": "npm",
+    "name": "npm",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "devops",
+    "importance": 0.35,
+    "description": "Where react-native-diagnostics is published.",
+    "evidence": {
+      "section": "rn-diagnostics",
+      "quote": "Published on npm"
+    }
+  },
+  {
+    "id": "open-source",
+    "name": "Open source",
+    "type": "concept",
+    "kind": "Concept",
+    "cluster": "devops",
+    "importance": 0.4,
+    "description": "Code shared publicly for others to use.",
+    "evidence": {
+      "section": "about",
+      "quote": "I maintain an open-source React Native library on npm"
+    }
+  },
+  {
+    "id": "python",
+    "name": "Python",
+    "type": "technology",
+    "kind": "Language",
+    "cluster": "devops",
+    "importance": 0.35,
+    "description": "Used for automation scripts during the internship.",
+    "evidence": {
+      "section": "experience",
+      "quote": "wrote Python scripts to automate internal workflows"
+    }
+  }
+]

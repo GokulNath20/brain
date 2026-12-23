@@ -1,0 +1,243 @@
+[
+  {
+    "id": "uum-degree",
+    "name": "Software Engineering degree",
+    "type": "milestone",
+    "kind": "Education",
+    "cluster": "journey",
+    "importance": 0.7,
+    "description": "Bachelor of Science with Honours at Universiti Utara Malaysia. Graduated with a CGPA of 3.62.",
+    "evidence": {
+      "section": "experience",
+      "quote": "Bachelor of Science with Honours (Software Engineering) Universiti Utara Malaysia (UUM)"
+    },
+    "meta": {
+      "area": "journey",
+      "start": "2019",
+      "end": "2023"
+    }
+  },
+  {
+    "id": "newrll-internship",
+    "name": "Frontend internship, Newrll",
+    "type": "milestone",
+    "kind": "Experience",
+    "cluster": "journey",
+    "importance": 0.65,
+    "description": "Client-side development for mobile, web and desktop interfaces.",
+    "evidence": {
+      "section": "experience",
+      "quote": "Frontend Developer (Internship) Newrll Sdn Bhd · Kuala Lumpur Oct 2022 – Apr 2023"
+    },
+    "meta": {
+      "area": "journey",
+      "start": "2022-10",
+      "end": "2023-04"
+    }
+  },
+  {
+    "id": "daikin-role",
+    "name": "Mobile developer, Daikin Malaysia",
+    "type": "milestone",
+    "kind": "Experience",
+    "cluster": "journey",
+    "importance": 0.9,
+    "description": "Built and maintained two React Native IoT apps in production.",
+    "evidence": {
+      "section": "experience",
+      "quote": "Mobile Application Developer Daikin Malaysia Sdn Bhd · Sungai Buloh Jun 2023 – Dec 2026"
+    },
+    "meta": {
+      "area": "journey",
+      "start": "2023-06",
+      "end": "2026-12"
+    }
+  },
+  {
+    "id": "cert-javascript",
+    "name": "JavaScript course certificate",
+    "type": "milestone",
+    "kind": "Certificate",
+    "cluster": "journey",
+    "importance": 0.4,
+    "description": "JavaScript Complete Grandmaster Course.",
+    "evidence": {
+      "section": "ai",
+      "quote": "JavaScript Complete Grandmaster Course Course certificate · Jul 2026"
+    },
+    "urls": [
+      {
+        "label": "View credential",
+        "url": "https://www.udemy.com/certificate/UC-43ed8061-bae5-427a-bd91-368505d6a498/"
+      }
+    ],
+    "meta": {
+      "area": "journey",
+      "start": "2026-07"
+    }
+  },
+  {
+    "id": "badge-ai-studio",
+    "name": "Google AI Studio badge",
+    "type": "milestone",
+    "kind": "Skill badge",
+    "cluster": "journey",
+    "importance": 0.4,
+    "description": "Develop AI-Powered Prototypes in Google AI Studio, from Google Cloud Skills Boost.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Develop AI-Powered Prototypes in Google AI Studio Google Cloud Skills Boost · Dec 2026"
+    },
+    "urls": [
+      {
+        "label": "View credential",
+        "url": "https://www.credly.com/badges/cecb7b3f-7088-4343-bf8c-68cf164c29fa/public_url"
+      }
+    ],
+    "meta": {
+      "area": "journey",
+      "start": "2026-12"
+    }
+  },
+  {
+    "id": "badge-llm",
+    "name": "Large Language Models badge",
+    "type": "milestone",
+    "kind": "Skill badge",
+    "cluster": "journey",
+    "importance": 0.4,
+    "description": "Introduction to Large Language Models, from Google Cloud Skills Boost.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Introduction to Large Language Models Google Cloud Skills Boost · Dec 2026"
+    },
+    "urls": [
+      {
+        "label": "View credential",
+        "url": "https://www.skills.google/public_profiles/f2a75e22-8226-4d9d-a624-194be1ef11f6/badges/30318244"
+      }
+    ],
+    "meta": {
+      "area": "journey",
+      "start": "2026-12"
+    }
+  },
+  {
+    "id": "badge-genai",
+    "name": "Generative AI badge",
+    "type": "milestone",
+    "kind": "Skill badge",
+    "cluster": "journey",
+    "importance": 0.4,
+    "description": "Introduction to Generative AI, from Google Cloud Skills Boost.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Introduction to Generative AI Google Cloud Skills Boost · Dec 2026"
+    },
+    "urls": [
+      {
+        "label": "View credential",
+        "url": "https://www.skills.google/public_profiles/f2a75e22-8226-4d9d-a624-194be1ef11f6/badges/30317826"
+      }
+    ],
+    "meta": {
+      "area": "journey",
+      "start": "2026-12"
+    }
+  },
+  {
+    "id": "cert-aws-ai",
+    "name": "AWS AI Practitioner",
+    "type": "milestone",
+    "kind": "Certification",
+    "cluster": "journey",
+    "importance": 0.55,
+    "description": "AWS Certified AI Practitioner (AIF-C01). The website gives no date.",
+    "evidence": {
+      "section": "ai",
+      "quote": "AWS Certified AI Practitioner Amazon Web Services · AIF-C01"
+    },
+    "urls": [
+      {
+        "label": "View credential",
+        "url": "https://www.credly.com/badges/07a7bd01-d40a-4a4f-82dd-fbb48dc766fb"
+      }
+    ],
+    "meta": {
+      "area": "journey"
+    }
+  },
+  {
+    "id": "cert-aws-cloud",
+    "name": "AWS Cloud Practitioner",
+    "type": "milestone",
+    "kind": "Certification",
+    "cluster": "journey",
+    "importance": 0.55,
+    "description": "AWS Certified Cloud Practitioner (CLF-C02). The website gives no date.",
+    "evidence": {
+      "section": "ai",
+      "quote": "AWS Certified Cloud Practitioner Amazon Web Services · CLF-C02"
+    },
+    "urls": [
+      {
+        "label": "View credential",
+        "url": "https://www.credly.com/badges/6e5fccea-5564-438a-a0f9-42da1413a459/public_url"
+      }
+    ],
+    "meta": {
+      "area": "journey"
+    }
+  },
+  {
+    "id": "phase-before-ai",
+    "name": "Before AI: every line by hand",
+    "type": "milestone",
+    "kind": "Phase",
+    "cluster": "journey",
+    "importance": 0.45,
+    "description": "Learned native Android, iOS and large codebases the long way.",
+    "evidence": {
+      "section": "journey",
+      "quote": "Before AI Writing every line by hand"
+    },
+    "meta": {
+      "area": "journey",
+      "order": 1
+    }
+  },
+  {
+    "id": "phase-now",
+    "name": "Now: directing AI agents",
+    "type": "milestone",
+    "kind": "Phase",
+    "cluster": "journey",
+    "importance": 0.5,
+    "description": "Agents write much of the code. The work is reviewing it, integrating services and owning the tests.",
+    "evidence": {
+      "section": "journey",
+      "quote": "Now Directing and auditing AI agents"
+    },
+    "meta": {
+      "area": "journey",
+      "order": 2
+    }
+  },
+  {
+    "id": "phase-next",
+    "name": "Next: agent-driven development",
+    "type": "milestone",
+    "kind": "Phase",
+    "cluster": "journey",
+    "importance": 0.5,
+    "description": "Building the workflows, hand-offs and guardrails that let agents ship reliable software.",
+    "evidence": {
+      "section": "journey",
+      "quote": "Next · my roadmap Agent-driven development"
+    },
+    "meta": {
+      "area": "journey",
+      "order": 3
+    }
+  }
+]

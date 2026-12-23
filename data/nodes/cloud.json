@@ -1,0 +1,600 @@
+[
+  {
+    "id": "aws",
+    "name": "AWS",
+    "type": "technology",
+    "kind": "Cloud platform",
+    "cluster": "cloud",
+    "importance": 0.85,
+    "description": "Serverless backends for the Daikin apps, AI environments, and two certifications.",
+    "evidence": {
+      "section": "about",
+      "quote": "Backend & cloud Firebase, Supabase, AWS serverless, Node.js & REST APIs"
+    }
+  },
+  {
+    "id": "aws-lambda",
+    "name": "AWS Lambda",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.45,
+    "description": "Serverless functions, used in both backend and AI work.",
+    "evidence": {
+      "section": "skills",
+      "quote": "AWS Lambda · API Gateway · S3"
+    }
+  },
+  {
+    "id": "api-gateway",
+    "name": "API Gateway",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.3,
+    "description": "Fronts serverless APIs on AWS.",
+    "evidence": {
+      "section": "skills",
+      "quote": "AWS Lambda · API Gateway · S3"
+    }
+  },
+  {
+    "id": "s3",
+    "name": "Amazon S3",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.3,
+    "description": "Object storage on AWS.",
+    "evidence": {
+      "section": "skills",
+      "quote": "AWS Lambda · API Gateway · S3"
+    }
+  },
+  {
+    "id": "cognito",
+    "name": "Amazon Cognito",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.3,
+    "description": "User sign-in on AWS.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Amazon Cognito · IAM · CloudWatch"
+    }
+  },
+  {
+    "id": "iam",
+    "name": "AWS IAM",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.25,
+    "description": "Access control on AWS.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Amazon Cognito · IAM · CloudWatch"
+    }
+  },
+  {
+    "id": "cloudwatch",
+    "name": "CloudWatch",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.25,
+    "description": "Logs and metrics on AWS.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Amazon Cognito · IAM · CloudWatch"
+    }
+  },
+  {
+    "id": "eventbridge",
+    "name": "EventBridge",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.25,
+    "description": "Event routing on AWS, part of the AI toolkit.",
+    "evidence": {
+      "section": "ai",
+      "quote": "AWS Lambda · EventBridge"
+    }
+  },
+  {
+    "id": "firebase",
+    "name": "Firebase",
+    "type": "technology",
+    "kind": "Cloud platform",
+    "cluster": "cloud",
+    "importance": 0.75,
+    "description": "Backend services for the Daikin apps and Mobile Maths.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Firebase (Auth, Firestore, RTDB, FCM, Cloud Functions, Remote Config)"
+    }
+  },
+  {
+    "id": "firestore",
+    "name": "Firestore",
+    "type": "technology",
+    "kind": "Database",
+    "cluster": "cloud",
+    "importance": 0.35,
+    "description": "Firebase's document database.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Firebase (Auth, Firestore, RTDB, FCM, Cloud Functions, Remote Config)"
+    }
+  },
+  {
+    "id": "firebase-auth",
+    "name": "Firebase Auth",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.3,
+    "description": "User sign-in on Firebase.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Firebase (Auth, Firestore, RTDB, FCM, Cloud Functions, Remote Config)"
+    }
+  },
+  {
+    "id": "realtime-database",
+    "name": "Realtime Database",
+    "type": "technology",
+    "kind": "Database",
+    "cluster": "cloud",
+    "importance": 0.25,
+    "description": "Firebase's live-syncing database.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Firebase (Auth, Firestore, RTDB, FCM, Cloud Functions, Remote Config)"
+    }
+  },
+  {
+    "id": "fcm",
+    "name": "Firebase Cloud Messaging",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.35,
+    "description": "Sends push notifications.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Push notifications (FCM / HMS)"
+    }
+  },
+  {
+    "id": "cloud-functions",
+    "name": "Cloud Functions",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.4,
+    "description": "Serverless functions on Firebase, behind the Mobile Maths payments.",
+    "evidence": {
+      "section": "mobile-maths",
+      "quote": "backed by Firebase Cloud Functions"
+    }
+  },
+  {
+    "id": "remote-config",
+    "name": "Remote Config",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.25,
+    "description": "Changes app behaviour without a new release.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Firebase (Auth, Firestore, RTDB, FCM, Cloud Functions, Remote Config)"
+    }
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase",
+    "type": "technology",
+    "kind": "Cloud platform",
+    "cluster": "cloud",
+    "importance": 0.7,
+    "description": "The backend for Fintellium.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Supabase (Postgres, RLS, Auth, Edge Functions)"
+    }
+  },
+  {
+    "id": "postgres",
+    "name": "Postgres",
+    "type": "technology",
+    "kind": "Database",
+    "cluster": "cloud",
+    "importance": 0.4,
+    "description": "The relational database inside Supabase.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Supabase (Postgres, RLS, Auth, Edge Functions)"
+    }
+  },
+  {
+    "id": "row-level-security",
+    "name": "Row-level security",
+    "type": "concept",
+    "kind": "Concept",
+    "cluster": "cloud",
+    "importance": 0.3,
+    "description": "Database rules that limit each user to their own rows.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Supabase (Postgres, RLS, Auth, Edge Functions)"
+    }
+  },
+  {
+    "id": "edge-functions",
+    "name": "Supabase Edge Functions",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.35,
+    "description": "Server-side functions on Supabase, part of the AI toolkit.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Supabase Edge Functions"
+    }
+  },
+  {
+    "id": "azure",
+    "name": "Microsoft Azure",
+    "type": "technology",
+    "kind": "Cloud platform",
+    "cluster": "cloud",
+    "importance": 0.65,
+    "description": "The full backend for Malamap.",
+    "evidence": {
+      "section": "malamap",
+      "quote": "Built as a cross-platform app on a full Microsoft Azure backend"
+    }
+  },
+  {
+    "id": "azure-functions",
+    "name": "Azure Functions",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.35,
+    "description": "Runs the Malamap API.",
+    "evidence": {
+      "section": "malamap",
+      "quote": "an API on Azure Functions"
+    }
+  },
+  {
+    "id": "azure-sql",
+    "name": "Azure SQL",
+    "type": "technology",
+    "kind": "Database",
+    "cluster": "cloud",
+    "importance": 0.35,
+    "description": "Stores the Malamap data.",
+    "evidence": {
+      "section": "malamap",
+      "quote": "data in Azure SQL and Blob Storage"
+    }
+  },
+  {
+    "id": "entra",
+    "name": "Entra External ID",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.35,
+    "description": "Handles sign-in for Malamap.",
+    "evidence": {
+      "section": "malamap",
+      "quote": "Sign-in with Microsoft Entra External ID"
+    }
+  },
+  {
+    "id": "blob-storage",
+    "name": "Blob Storage",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.3,
+    "description": "Stores data for Malamap.",
+    "evidence": {
+      "section": "malamap",
+      "quote": "data in Azure SQL and Blob Storage"
+    }
+  },
+  {
+    "id": "azure-maps",
+    "name": "Azure Maps",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.3,
+    "description": "Supplies the maps in Malamap.",
+    "evidence": {
+      "section": "malamap",
+      "quote": "maps from Azure Maps"
+    }
+  },
+  {
+    "id": "notification-hubs",
+    "name": "Notification Hubs",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.3,
+    "description": "Sends push notifications for Malamap.",
+    "evidence": {
+      "section": "malamap",
+      "quote": "push through Notification Hubs"
+    }
+  },
+  {
+    "id": "nodejs",
+    "name": "Node.js",
+    "type": "technology",
+    "kind": "Runtime",
+    "cluster": "cloud",
+    "importance": 0.5,
+    "description": "JavaScript on the server.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Node.js"
+    }
+  },
+  {
+    "id": "rest-apis",
+    "name": "REST APIs",
+    "type": "technology",
+    "kind": "Protocol",
+    "cluster": "cloud",
+    "importance": 0.5,
+    "description": "The common way the apps talk to their backends.",
+    "evidence": {
+      "section": "skills",
+      "quote": "REST APIs · WebSockets · Webhooks"
+    }
+  },
+  {
+    "id": "websockets",
+    "name": "WebSockets",
+    "type": "technology",
+    "kind": "Protocol",
+    "cluster": "cloud",
+    "importance": 0.3,
+    "description": "Live two-way connections.",
+    "evidence": {
+      "section": "skills",
+      "quote": "REST APIs · WebSockets · Webhooks"
+    }
+  },
+  {
+    "id": "webhooks",
+    "name": "Webhooks",
+    "type": "concept",
+    "kind": "Concept",
+    "cluster": "cloud",
+    "importance": 0.25,
+    "description": "Services notifying each other when something happens.",
+    "evidence": {
+      "section": "skills",
+      "quote": "REST APIs · WebSockets · Webhooks"
+    }
+  },
+  {
+    "id": "mongodb",
+    "name": "MongoDB",
+    "type": "technology",
+    "kind": "Database",
+    "cluster": "cloud",
+    "importance": 0.45,
+    "description": "Stores the glucose dashboard data, and was used during the internship.",
+    "evidence": {
+      "section": "skills",
+      "quote": "MongoDB · MySQL"
+    }
+  },
+  {
+    "id": "mongodb-atlas",
+    "name": "MongoDB Atlas",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "cloud",
+    "importance": 0.25,
+    "description": "Hosted MongoDB, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Firebase MongoDB Atlas Vercel"
+    }
+  },
+  {
+    "id": "mysql",
+    "name": "MySQL",
+    "type": "technology",
+    "kind": "Database",
+    "cluster": "cloud",
+    "importance": 0.3,
+    "description": "Relational database, used during the internship.",
+    "evidence": {
+      "section": "skills",
+      "quote": "MongoDB · MySQL"
+    }
+  },
+  {
+    "id": "payment-gateways",
+    "name": "Payment gateways",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "cloud",
+    "importance": 0.45,
+    "description": "Taking payments in apps, including subscriptions in Mobile Maths.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Payment gateways (HitPay)"
+    }
+  },
+  {
+    "id": "hitpay",
+    "name": "HitPay",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.25,
+    "description": "A payment gateway.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Payment gateways (HitPay)"
+    }
+  },
+  {
+    "id": "railway",
+    "name": "Railway",
+    "type": "tool",
+    "kind": "Hosting",
+    "cluster": "cloud",
+    "importance": 0.35,
+    "description": "Hosts the Nightscout server behind the glucose dashboard.",
+    "evidence": {
+      "section": "glucose-dashboard",
+      "quote": "self-hosted Nightscout instance on Railway"
+    }
+  },
+  {
+    "id": "nightscout",
+    "name": "Nightscout",
+    "type": "technology",
+    "kind": "Platform",
+    "cluster": "cloud",
+    "importance": 0.35,
+    "description": "The self-hosted server that collects the glucose readings.",
+    "evidence": {
+      "section": "glucose-dashboard",
+      "quote": "Built a custom web dashboard on top of the Nightscout data"
+    }
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel",
+    "type": "tool",
+    "kind": "Hosting",
+    "cluster": "cloud",
+    "importance": 0.3,
+    "description": "Connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "MongoDB Atlas Vercel Railway"
+    }
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare",
+    "type": "tool",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.25,
+    "description": "Connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Railway Cloudflare Azure MCP"
+    }
+  },
+  {
+    "id": "azure-mcp",
+    "name": "Azure MCP",
+    "type": "tool",
+    "kind": "Connector",
+    "cluster": "cloud",
+    "importance": 0.25,
+    "description": "Connects the AI agents to Azure.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Cloudflare Azure MCP Stripe"
+    }
+  },
+  {
+    "id": "stripe",
+    "name": "Stripe",
+    "type": "tool",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.25,
+    "description": "Payments platform, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Azure MCP Stripe RevenueCat"
+    }
+  },
+  {
+    "id": "revenuecat",
+    "name": "RevenueCat",
+    "type": "tool",
+    "kind": "Service",
+    "cluster": "cloud",
+    "importance": 0.25,
+    "description": "Subscription platform, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Stripe RevenueCat"
+    }
+  },
+  {
+    "id": "heroku",
+    "name": "Heroku",
+    "type": "tool",
+    "kind": "Hosting",
+    "cluster": "cloud",
+    "importance": 0.25,
+    "description": "Used to deploy services during the internship.",
+    "evidence": {
+      "section": "experience",
+      "quote": "Deployed services via Heroku and integrated MongoDB/MySQL"
+    }
+  },
+  {
+    "id": "postman",
+    "name": "Postman",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "cloud",
+    "importance": 0.3,
+    "description": "API testing, from the internship through to the current agent stack.",
+    "evidence": {
+      "section": "experience",
+      "quote": "Tested and debugged APIs with Postman and Apidog"
+    }
+  },
+  {
+    "id": "apidog",
+    "name": "Apidog",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "cloud",
+    "importance": 0.2,
+    "description": "API testing during the internship.",
+    "evidence": {
+      "section": "experience",
+      "quote": "Tested and debugged APIs with Postman and Apidog"
+    }
+  },
+  {
+    "id": "docker",
+    "name": "Docker",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "cloud",
+    "importance": 0.3,
+    "description": "Connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Postman Docker npm"
+    }
+  }
+]

@@ -1,0 +1,404 @@
+[
+  {
+    "id": "go-daikin",
+    "name": "Go Daikin",
+    "type": "project",
+    "kind": "Production app",
+    "cluster": "projects",
+    "importance": 0.95,
+    "description": "A live consumer IoT app from Daikin Malaysia.",
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "Production IoT app for controlling Daikin air conditioners"
+    },
+    "urls": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/my/app/go-daikin/id1478702563"
+      },
+      {
+        "label": "Google Play",
+        "url": "https://play.google.com/store/apps/details?id=my.com.daikin.app"
+      }
+    ],
+    "meta": {
+      "area": "mobile",
+      "purpose": "Lets people control their Daikin air conditioners from a phone.",
+      "highlights": [
+        "Delivered features end to end, including secure sign-in, indoor environment monitoring, multi-language support, geofencing and push notifications",
+        "Built Bluetooth and Wi-Fi connectivity for pairing and controlling air conditioners",
+        "Kept the apps current through React Native platform upgrades, with stable builds across iOS, Android and Huawei devices",
+        "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+      ],
+      "status": "In the app stores"
+    }
+  },
+  {
+    "id": "my-acson",
+    "name": "MY Acson",
+    "type": "project",
+    "kind": "Production app",
+    "cluster": "projects",
+    "importance": 0.9,
+    "description": "A live consumer IoT app for Acson Malaysia.",
+    "evidence": {
+      "section": "my-acson",
+      "quote": "Production IoT app for controlling Acson air conditioners"
+    },
+    "urls": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/my/app/my-acson/id1479184096"
+      },
+      {
+        "label": "Google Play",
+        "url": "https://play.google.com/store/apps/details?id=my.com.acson.app"
+      }
+    ],
+    "meta": {
+      "area": "mobile",
+      "purpose": "Lets people control their Acson air conditioners from a phone.",
+      "highlights": [
+        "Delivered features end to end, including secure sign-in, indoor environment monitoring, multi-language support, geofencing and push notifications",
+        "Built Bluetooth and Wi-Fi connectivity for pairing and controlling air conditioners",
+        "Kept the apps current through React Native platform upgrades, with stable builds across iOS, Android and Huawei devices",
+        "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+      ],
+      "status": "In the app stores"
+    }
+  },
+  {
+    "id": "fintellium",
+    "name": "Fintellium",
+    "type": "project",
+    "kind": "Personal product",
+    "cluster": "projects",
+    "importance": 1,
+    "description": "An AI money assistant for iOS and Android, in 24 languages and 160+ currencies.",
+    "evidence": {
+      "section": "fintellium",
+      "quote": "AI money assistant for iOS and Android"
+    },
+    "urls": [
+      {
+        "label": "Website",
+        "url": "https://fintellium.com"
+      }
+    ],
+    "meta": {
+      "area": "mobile",
+      "purpose": "Helps people track spending, plan budgets and goals, and ask questions about their finances.",
+      "highlights": [
+        "Capture in seconds by voice, receipt scan or keypad, on an offline-first data layer that syncs to Supabase with secure, per-user access",
+        "Budgets that track spending pace, savings goals with monthly targets, six-month cash-flow reports and PDF/CSV export",
+        "A 0–100 financial health score, recurring subscription detection and smart notifications for budgets, bills and recaps",
+        "In-app Pro subscription with local pricing, 24 languages, multi-currency conversion and biometric unlock"
+      ],
+      "status": "Early access"
+    }
+  },
+  {
+    "id": "malamap",
+    "name": "Malamap",
+    "type": "project",
+    "kind": "Personal product",
+    "cluster": "projects",
+    "importance": 0.8,
+    "description": "A night-market finder on a full Microsoft Azure backend.",
+    "evidence": {
+      "section": "malamap",
+      "quote": "Find tonight’s pasar malam, bazaars and night markets nearby"
+    },
+    "meta": {
+      "area": "cloud",
+      "purpose": "Helps people find tonight’s pasar malam and see which stalls are there.",
+      "highlights": [
+        "Tonight and map views of nearby markets, with opening days and hours",
+        "Market pages with the stalls that trade there, plus a space for traders"
+      ],
+      "status": "In development"
+    }
+  },
+  {
+    "id": "glucose-dashboard",
+    "name": "Glucose monitoring dashboard",
+    "type": "project",
+    "kind": "Personal project",
+    "cluster": "projects",
+    "importance": 0.7,
+    "description": "A web dashboard for continuous glucose monitor readings.",
+    "evidence": {
+      "section": "glucose-dashboard",
+      "quote": "A personal dashboard for continuous glucose monitor (CGM) data"
+    },
+    "meta": {
+      "area": "iot",
+      "purpose": "Lets family keep an eye on readings from any device, and turns weeks of data into a PDF for doctor visits.",
+      "highlights": [
+        "Connected the Ottai app to a self-hosted Nightscout instance on Railway, backed by MongoDB",
+        "Built a custom web dashboard on top of the Nightscout data for clear, at-a-glance trends",
+        "Automated PDF report extraction so readings can be reviewed and shared easily"
+      ]
+    }
+  },
+  {
+    "id": "rn-diagnostics",
+    "name": "react-native-diagnostics",
+    "type": "project",
+    "kind": "Open-source library",
+    "cluster": "projects",
+    "importance": 0.75,
+    "description": "A drop-in overlay of live performance and device metrics.",
+    "evidence": {
+      "section": "rn-diagnostics",
+      "quote": "Lightweight native diagnostics for React Native apps"
+    },
+    "urls": [
+      {
+        "label": "npm",
+        "url": "https://www.npmjs.com/package/react-native-diagnostics"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/GokulNath20/react-native-diagnostics"
+      }
+    ],
+    "meta": {
+      "area": "mobile",
+      "purpose": "Shows developers how their React Native app is performing while they build and test it.",
+      "highlights": [
+        "Drop-in overlay showing FPS, CPU, memory and other device metrics in real time",
+        "Native implementations for iOS and Android, plus React hooks for custom dashboards or analytics",
+        "Typed API with zero runtime dependencies, compatible with Expo development builds"
+      ],
+      "status": "Published on npm"
+    }
+  },
+  {
+    "id": "mobile-maths",
+    "name": "Mobile Maths",
+    "type": "project",
+    "kind": "Independent project",
+    "cluster": "projects",
+    "importance": 0.65,
+    "description": "A maths learning app with targeted lessons and timed practice.",
+    "evidence": {
+      "section": "mobile-maths",
+      "quote": "Cross-platform maths learning app that diagnoses where a student struggles"
+    },
+    "urls": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/GokulNath20/MobileMaths-MobileApp"
+      }
+    ],
+    "meta": {
+      "area": "mobile",
+      "purpose": "Finds where a student struggles, then assigns video lessons and practice drills.",
+      "highlights": [
+        "Diagnostic assessment that maps each student to targeted video lessons",
+        "Subscription payments through a payment gateway, backed by Firebase Cloud Functions",
+        "Offline video playback and gamified practice drills"
+      ]
+    }
+  },
+  {
+    "id": "taste-of-tamil-nadu",
+    "name": "Taste of Tamil Nadu",
+    "type": "project",
+    "kind": "Independent project",
+    "cluster": "projects",
+    "importance": 0.6,
+    "description": "An app for a South Indian restaurant brand.",
+    "evidence": {
+      "section": "taste-of-tamil-nadu",
+      "quote": "Cross-platform app for a South Indian restaurant brand"
+    },
+    "urls": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/GokulNath20/TasteOfTamilNadu-MobileApp"
+      }
+    ],
+    "meta": {
+      "area": "mobile",
+      "purpose": "Lets diners browse the menu, reserve a table and see promotions.",
+      "highlights": [
+        "Menu browsing with categories and dietary filters",
+        "Table reservation flow",
+        "Promotions, location and opening hours, and light/dark themes"
+      ]
+    }
+  },
+  {
+    "id": "ultimate-3d-racing",
+    "name": "Ultimate 3D Racing",
+    "type": "project",
+    "kind": "Browser game",
+    "cluster": "projects",
+    "importance": 0.75,
+    "description": "A 3D racing game with ten circuits, six cars and AI rivals.",
+    "evidence": {
+      "section": "ultimate-3d-racing",
+      "quote": "Race AI rivals across ten circuits"
+    },
+    "urls": [
+      {
+        "label": "Play",
+        "url": "https://www.gnvspace.com/ultimate-3d-racing/"
+      }
+    ],
+    "meta": {
+      "area": "web",
+      "purpose": "A full racing game that needs nothing installed.",
+      "highlights": [
+        "Six cars that each drive differently, with drifting, nitro, slipstreaming and a career to build"
+      ],
+      "status": "Playable now"
+    }
+  },
+  {
+    "id": "kapcai-rush",
+    "name": "Kapcai Rush",
+    "type": "project",
+    "kind": "Browser game",
+    "cluster": "projects",
+    "importance": 0.7,
+    "description": "A 3D endless rider set among old Malaysian shophouses.",
+    "evidence": {
+      "section": "kapcai-rush",
+      "quote": "Deliver nasi lemak on a kapcai"
+    },
+    "urls": [
+      {
+        "label": "Play",
+        "url": "https://www.gnvspace.com/kapcai-rush/"
+      }
+    ],
+    "meta": {
+      "area": "web",
+      "purpose": "Weave through sunset traffic to beat the delivery distance.",
+      "highlights": [
+        "Skim past cars to build a combo, fill the turbo and beat the delivery distance"
+      ],
+      "status": "Playable now"
+    }
+  },
+  {
+    "id": "haven",
+    "name": "HAVEN",
+    "type": "project",
+    "kind": "Browser 3D world",
+    "cluster": "projects",
+    "importance": 0.75,
+    "description": "An open 3D countryside to explore, through day and night, sun and rain.",
+    "evidence": {
+      "section": "haven",
+      "quote": "A countryside world I built from scratch for the web"
+    },
+    "urls": [
+      {
+        "label": "Enter HAVEN",
+        "url": "https://www.havenworld.gnvspace.com"
+      }
+    ],
+    "meta": {
+      "area": "web",
+      "purpose": "A world to wander: a lakeside home, a busy little town and an airfield.",
+      "highlights": [
+        "Fly a jet or a helicopter",
+        "Cars that really crash",
+        "A town that lives",
+        "Movie night on the sofa"
+      ],
+      "status": "Playable now"
+    }
+  },
+  {
+    "id": "neon-snake",
+    "name": "Neon Snake",
+    "type": "project",
+    "kind": "Browser game",
+    "cluster": "projects",
+    "importance": 0.5,
+    "description": "A small arcade game that opens in one click.",
+    "evidence": {
+      "section": "neon-snake",
+      "quote": "A small arcade game I built for the web"
+    },
+    "urls": [
+      {
+        "label": "Play",
+        "url": "https://www.gnvspace.com/neon-snake-game"
+      }
+    ],
+    "meta": {
+      "area": "web",
+      "purpose": "Eat the glowing orbs, grow longer and beat your best score.",
+      "highlights": [
+        "Eat the glowing orbs, grow longer and see how long you survive"
+      ],
+      "status": "Playable now"
+    }
+  },
+  {
+    "id": "custom-llm",
+    "name": "Custom LLM assistant",
+    "type": "project",
+    "kind": "R&D",
+    "cluster": "projects",
+    "importance": 0.7,
+    "description": "Research at Daikin Malaysia into an in-app assistant.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Fine-tuned a custom language model for an in-app assistant"
+    },
+    "meta": {
+      "area": "ai",
+      "purpose": "Tested how well a fine-tuned model could power an assistant inside an app.",
+      "highlights": [
+        "Explored both on-device and cloud inference on AWS to balance quality and cost"
+      ]
+    }
+  },
+  {
+    "id": "ai-code-review",
+    "name": "AI code review",
+    "type": "project",
+    "kind": "Proof of concept",
+    "cluster": "projects",
+    "importance": 0.7,
+    "description": "An internal proof of concept at Daikin Malaysia.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Automated pull-request reviews using Claude on Amazon Bedrock"
+    },
+    "meta": {
+      "area": "ai",
+      "purpose": "Reviews pull requests automatically, following each repository’s conventions.",
+      "highlights": [
+        "Review guidance tailored to each repository’s conventions"
+      ]
+    }
+  },
+  {
+    "id": "ai-cloud-environment",
+    "name": "Cost-safe AI cloud",
+    "type": "project",
+    "kind": "Platform setup",
+    "cluster": "projects",
+    "importance": 0.55,
+    "description": "A dedicated AWS environment for AI work at Daikin Malaysia.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Helped set up a dedicated AWS environment for AI development"
+    },
+    "meta": {
+      "area": "ai",
+      "purpose": "Gives AI development its own space, with spending kept under control.",
+      "highlights": [
+        "Added budget alerts and automatic safeguards to keep costs under control"
+      ]
+    }
+  }
+]

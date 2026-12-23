@@ -1,0 +1,14 @@
+[image: Mobile Maths app icon] Mobile Maths
+Independent project · EdTech
+React Native app & Firebase backend
+Cross-platform maths learning app that diagnoses where a student struggles, then assigns targeted video lessons and timed practice drills, with paid subscriptions.
+What I built
+Diagnostic assessment that maps each student to targeted video lessons
+Subscription payments through a payment gateway, backed by Firebase Cloud Functions
+Offline video playback and gamified practice drills
+React Native
+TypeScript
+Zustand
+Firebase
+Cloud Functions
+View on GitHub (link: https://github.com/GokulNath20/MobileMaths-MobileApp)

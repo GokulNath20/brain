@@ -1,0 +1,24 @@
+Play me (link: /neon-snake-game) Selangor · Malaysia
+Hi, I'm Gokul Nath Vina G o k u l N a t h V i n a
+Full Stack Mobile Developer — React Native, native Android & iOS, frontend to backend, AI agents Full Stack Mobile Developer —
+Yes, AI agents write most of my features these days. And no, testing and quality never get to skip the queue before anything ships. 😏
+I use AI agents the right way: clear specs, guardrails, review and tests, so what reaches production is quality, not just speed. I build complete mobile products with React Native and TypeScript, and drop into native Android and iOS when a feature needs it. Frontend to backend: UI, state and offline data, Firebase, Supabase and AWS serverless, payments and subscriptions, analytics, BLE/IoT and AI agent features, plus the CI/CD, releases, monitoring and upkeep that keep it all running smoothly once it's live.
+View my work Get in touch
+~/gnvspace — ship.sh
+$ agent build --feature next-big-thing
+→ drafted by an AI agent, working from my specs, skills & guardrails
+$ npm run ship
+… queued: review, tests, quality checks
+✓ risk-based review by me: core hooks & shared components (not every semicolon)
+✓ tests green · lint clean · types clean
+✓ shipped to production: mobile, web and cloud
+$ npm run monitor -- --watch
+● watching errors, crashes and performance
+✓ issues caught and fixed before users notice
+✓ dependencies and platforms kept up to date
+$
+Years building mobile apps 3+
+Shipped to Play, App Store & AppGallery 3 stores
+Certs & badges · AWS, Google Cloud & more 6
+Open-source React Native library npm
+Scroll

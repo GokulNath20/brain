@@ -1,0 +1,275 @@
+[
+  {
+    "id": "clickup",
+    "name": "ClickUp",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.35,
+    "description": "Project tracking.",
+    "evidence": {
+      "section": "skills",
+      "quote": "ClickUp · Slack"
+    }
+  },
+  {
+    "id": "slack",
+    "name": "Slack",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.25,
+    "description": "Team messaging.",
+    "evidence": {
+      "section": "skills",
+      "quote": "ClickUp · Slack"
+    }
+  },
+  {
+    "id": "jira",
+    "name": "Jira",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.25,
+    "description": "Issue tracking, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Jira Confluence"
+    }
+  },
+  {
+    "id": "confluence",
+    "name": "Confluence",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.25,
+    "description": "Team documentation, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Jira Confluence Linear"
+    }
+  },
+  {
+    "id": "linear",
+    "name": "Linear",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.25,
+    "description": "Issue tracking, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Confluence Linear ClickUp"
+    }
+  },
+  {
+    "id": "notion",
+    "name": "Notion",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.25,
+    "description": "Notes and docs, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "ClickUp Notion Obsidian"
+    }
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.3,
+    "description": "Linked notes, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Notion Obsidian Microsoft 365"
+    }
+  },
+  {
+    "id": "microsoft-365",
+    "name": "Microsoft 365",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.25,
+    "description": "Office tools, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Obsidian Microsoft 365"
+    }
+  },
+  {
+    "id": "microsoft-learn",
+    "name": "Microsoft Learn",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.25,
+    "description": "Microsoft documentation, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Context7 docs Microsoft Learn"
+    }
+  },
+  {
+    "id": "google-workspace",
+    "name": "Google Workspace",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.35,
+    "description": "Mail, calendar and documents, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Google Workspace Gmail Google Calendar"
+    }
+  },
+  {
+    "id": "gmail",
+    "name": "Gmail",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.18,
+    "description": "Part of Google Workspace, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Gmail"
+    }
+  },
+  {
+    "id": "google-calendar",
+    "name": "Google Calendar",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.18,
+    "description": "Part of Google Workspace, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Google Calendar"
+    }
+  },
+  {
+    "id": "google-drive",
+    "name": "Google Drive",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.18,
+    "description": "Part of Google Workspace, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Google Drive"
+    }
+  },
+  {
+    "id": "google-docs",
+    "name": "Google Docs",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.18,
+    "description": "Part of Google Workspace, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Google Docs"
+    }
+  },
+  {
+    "id": "google-sheets",
+    "name": "Google Sheets",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.18,
+    "description": "Part of Google Workspace, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Google Sheets"
+    }
+  },
+  {
+    "id": "google-slides",
+    "name": "Google Slides",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.18,
+    "description": "Part of Google Workspace, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Google Slides"
+    }
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.25,
+    "description": "Listed under video and marketing, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "ElevenLabs HyperFrames"
+    }
+  },
+  {
+    "id": "hyperframes",
+    "name": "HyperFrames",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.25,
+    "description": "Listed under video and marketing, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "HyperFrames Metricool"
+    }
+  },
+  {
+    "id": "metricool",
+    "name": "Metricool",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.25,
+    "description": "Listed under video and marketing, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "HyperFrames Metricool"
+    }
+  },
+  {
+    "id": "chrome",
+    "name": "Chrome",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.25,
+    "description": "Browser automation, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Chrome WhatsApp"
+    }
+  },
+  {
+    "id": "whatsapp",
+    "name": "WhatsApp",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "workflow",
+    "importance": 0.25,
+    "description": "Messaging automation, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Chrome WhatsApp"
+    }
+  }
+]

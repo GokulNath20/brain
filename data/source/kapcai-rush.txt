@@ -1,0 +1,9 @@
+3D endless rider · Plays in your browser
+Kapcai Rush
+Deliver nasi lemak on a kapcai, weaving through sunset traffic past old Malaysian shophouses. Skim past cars to build a combo, fill the turbo and beat the delivery distance.
+A and D or arrow keys to steer, hold Space for turbo. Drag to steer on phones.
+JavaScript
+three.js
+Blender
+Web Audio
+Play Kapcai Rush (link: /kapcai-rush/)

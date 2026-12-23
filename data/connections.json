@@ -1,0 +1,3148 @@
+[
+  {
+    "source": "go-daikin",
+    "target": "react-native",
+    "type": "uses",
+    "description": "Go Daikin lists React Native in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "React Native"
+    }
+  },
+  {
+    "source": "go-daikin",
+    "target": "typescript",
+    "type": "uses",
+    "description": "Go Daikin lists TypeScript in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "TypeScript"
+    }
+  },
+  {
+    "source": "go-daikin",
+    "target": "hms",
+    "type": "uses",
+    "description": "Go Daikin lists Huawei Mobile Services in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "HMS"
+    }
+  },
+  {
+    "source": "go-daikin",
+    "target": "ble",
+    "type": "uses",
+    "description": "Bluetooth pairs and controls Daikin air conditioners.",
+    "strength": 3,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "Built Bluetooth and Wi-Fi connectivity for pairing and controlling air conditioners"
+    }
+  },
+  {
+    "source": "go-daikin",
+    "target": "wifi-connectivity",
+    "type": "uses",
+    "description": "Wi-Fi connects Daikin air conditioners to the app.",
+    "strength": 3,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "Built Bluetooth and Wi-Fi connectivity for pairing and controlling air conditioners"
+    }
+  },
+  {
+    "source": "go-daikin",
+    "target": "device-pairing",
+    "type": "applies",
+    "description": "Built the connectivity for pairing air conditioners.",
+    "strength": 3,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "Built Bluetooth and Wi-Fi connectivity for pairing and controlling air conditioners"
+    }
+  },
+  {
+    "source": "go-daikin",
+    "target": "remote-control",
+    "type": "applies",
+    "description": "The app controls Daikin air conditioners.",
+    "strength": 3,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "Production IoT app for controlling Daikin air conditioners"
+    }
+  },
+  {
+    "source": "go-daikin",
+    "target": "aws",
+    "type": "uses",
+    "description": "AWS backend services were integrated into the app.",
+    "strength": 3,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+    }
+  },
+  {
+    "source": "go-daikin",
+    "target": "firebase",
+    "type": "uses",
+    "description": "Firebase backend services were integrated into the app.",
+    "strength": 3,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+    }
+  },
+  {
+    "source": "go-daikin",
+    "target": "i18n",
+    "type": "applies",
+    "description": "Multi-language support was delivered end to end.",
+    "strength": 3,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "Delivered features end to end, including secure sign-in, indoor environment monitoring, multi-language support, geofencing and push notifications"
+    }
+  },
+  {
+    "source": "go-daikin",
+    "target": "secure-sign-in",
+    "type": "applies",
+    "description": "Secure sign-in was delivered end to end.",
+    "strength": 3,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "Delivered features end to end, including secure sign-in, indoor environment monitoring, multi-language support, geofencing and push notifications"
+    }
+  },
+  {
+    "source": "go-daikin",
+    "target": "ieq",
+    "type": "applies",
+    "description": "Indoor environment monitoring was delivered end to end.",
+    "strength": 3,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "Delivered features end to end, including secure sign-in, indoor environment monitoring, multi-language support, geofencing and push notifications"
+    }
+  },
+  {
+    "source": "go-daikin",
+    "target": "geofencing",
+    "type": "applies",
+    "description": "Geofencing was delivered end to end.",
+    "strength": 3,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "Delivered features end to end, including secure sign-in, indoor environment monitoring, multi-language support, geofencing and push notifications"
+    }
+  },
+  {
+    "source": "go-daikin",
+    "target": "push-notifications",
+    "type": "applies",
+    "description": "Push notifications were delivered end to end.",
+    "strength": 3,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "Delivered features end to end, including secure sign-in, indoor environment monitoring, multi-language support, geofencing and push notifications"
+    }
+  },
+  {
+    "source": "go-daikin",
+    "target": "rn-upgrades",
+    "type": "applies",
+    "description": "The app was kept current through React Native upgrades.",
+    "strength": 3,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "Kept the apps current through React Native platform upgrades, with stable builds across iOS, Android and Huawei devices"
+    }
+  },
+  {
+    "source": "go-daikin",
+    "target": "app-releases",
+    "type": "applies",
+    "description": "Releases were managed on the App Store, Google Play and AppGallery.",
+    "strength": 3,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+    }
+  },
+  {
+    "source": "go-daikin",
+    "target": "app-store-connect",
+    "type": "released-on",
+    "description": "Released on the App Store.",
+    "strength": 3,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+    }
+  },
+  {
+    "source": "go-daikin",
+    "target": "google-play",
+    "type": "released-on",
+    "description": "Released on Google Play.",
+    "strength": 3,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+    }
+  },
+  {
+    "source": "go-daikin",
+    "target": "appgallery",
+    "type": "released-on",
+    "description": "Released on Huawei AppGallery.",
+    "strength": 3,
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "react-native",
+    "type": "uses",
+    "description": "MY Acson lists React Native in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "React Native"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "typescript",
+    "type": "uses",
+    "description": "MY Acson lists TypeScript in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "TypeScript"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "hms",
+    "type": "uses",
+    "description": "MY Acson lists Huawei Mobile Services in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "HMS"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "ble",
+    "type": "uses",
+    "description": "Bluetooth pairs and controls Acson air conditioners.",
+    "strength": 3,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "Built Bluetooth and Wi-Fi connectivity for pairing and controlling air conditioners"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "wifi-connectivity",
+    "type": "uses",
+    "description": "Wi-Fi connects Acson air conditioners to the app.",
+    "strength": 3,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "Built Bluetooth and Wi-Fi connectivity for pairing and controlling air conditioners"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "device-pairing",
+    "type": "applies",
+    "description": "Built the connectivity for pairing air conditioners.",
+    "strength": 3,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "Built Bluetooth and Wi-Fi connectivity for pairing and controlling air conditioners"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "remote-control",
+    "type": "applies",
+    "description": "The app controls Acson air conditioners.",
+    "strength": 3,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "Production IoT app for controlling Acson air conditioners"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "aws",
+    "type": "uses",
+    "description": "AWS backend services were integrated into the app.",
+    "strength": 3,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "firebase",
+    "type": "uses",
+    "description": "Firebase backend services were integrated into the app.",
+    "strength": 3,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "i18n",
+    "type": "applies",
+    "description": "Multi-language support was delivered end to end.",
+    "strength": 3,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "Delivered features end to end, including secure sign-in, indoor environment monitoring, multi-language support, geofencing and push notifications"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "secure-sign-in",
+    "type": "applies",
+    "description": "Secure sign-in was delivered end to end.",
+    "strength": 3,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "Delivered features end to end, including secure sign-in, indoor environment monitoring, multi-language support, geofencing and push notifications"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "ieq",
+    "type": "applies",
+    "description": "Indoor environment monitoring was delivered end to end.",
+    "strength": 3,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "Delivered features end to end, including secure sign-in, indoor environment monitoring, multi-language support, geofencing and push notifications"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "geofencing",
+    "type": "applies",
+    "description": "Geofencing was delivered end to end.",
+    "strength": 3,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "Delivered features end to end, including secure sign-in, indoor environment monitoring, multi-language support, geofencing and push notifications"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "push-notifications",
+    "type": "applies",
+    "description": "Push notifications were delivered end to end.",
+    "strength": 3,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "Delivered features end to end, including secure sign-in, indoor environment monitoring, multi-language support, geofencing and push notifications"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "rn-upgrades",
+    "type": "applies",
+    "description": "The app was kept current through React Native upgrades.",
+    "strength": 3,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "Kept the apps current through React Native platform upgrades, with stable builds across iOS, Android and Huawei devices"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "app-releases",
+    "type": "applies",
+    "description": "Releases were managed on the App Store, Google Play and AppGallery.",
+    "strength": 3,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "app-store-connect",
+    "type": "released-on",
+    "description": "Released on the App Store.",
+    "strength": 3,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "google-play",
+    "type": "released-on",
+    "description": "Released on Google Play.",
+    "strength": 3,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+    }
+  },
+  {
+    "source": "my-acson",
+    "target": "appgallery",
+    "type": "released-on",
+    "description": "Released on Huawei AppGallery.",
+    "strength": 3,
+    "evidence": {
+      "section": "my-acson",
+      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+    }
+  },
+  {
+    "source": "fintellium",
+    "target": "react-native",
+    "type": "uses",
+    "description": "Fintellium lists React Native in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "fintellium",
+      "quote": "React Native"
+    }
+  },
+  {
+    "source": "fintellium",
+    "target": "typescript",
+    "type": "uses",
+    "description": "Fintellium lists TypeScript in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "fintellium",
+      "quote": "TypeScript"
+    }
+  },
+  {
+    "source": "fintellium",
+    "target": "zustand",
+    "type": "uses",
+    "description": "Fintellium lists Zustand in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "fintellium",
+      "quote": "Zustand"
+    }
+  },
+  {
+    "source": "fintellium",
+    "target": "mmkv",
+    "type": "uses",
+    "description": "Fintellium lists MMKV in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "fintellium",
+      "quote": "MMKV"
+    }
+  },
+  {
+    "source": "fintellium",
+    "target": "maestro",
+    "type": "uses",
+    "description": "Fintellium lists Maestro in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "fintellium",
+      "quote": "Maestro"
+    }
+  },
+  {
+    "source": "fintellium",
+    "target": "supabase",
+    "type": "uses",
+    "description": "Data syncs to Supabase with secure, per-user access.",
+    "strength": 3,
+    "evidence": {
+      "section": "fintellium",
+      "quote": "syncs to Supabase with secure, per-user access"
+    }
+  },
+  {
+    "source": "fintellium",
+    "target": "offline-first",
+    "type": "applies",
+    "description": "The data layer works offline first, then syncs.",
+    "strength": 3,
+    "evidence": {
+      "section": "fintellium",
+      "quote": "on an offline-first data layer"
+    }
+  },
+  {
+    "source": "fintellium",
+    "target": "i18n",
+    "type": "applies",
+    "description": "The app runs in 24 languages.",
+    "strength": 3,
+    "evidence": {
+      "section": "fintellium",
+      "quote": "in 24 languages and 160+ currencies"
+    }
+  },
+  {
+    "source": "fintellium",
+    "target": "in-app-subscriptions",
+    "type": "applies",
+    "description": "A Pro subscription is sold in the app, with local pricing.",
+    "strength": 3,
+    "evidence": {
+      "section": "fintellium",
+      "quote": "In-app Pro subscription with local pricing"
+    }
+  },
+  {
+    "source": "fintellium",
+    "target": "push-notifications",
+    "type": "applies",
+    "description": "Smart notifications cover budgets, bills and recaps.",
+    "strength": 3,
+    "evidence": {
+      "section": "fintellium",
+      "quote": "smart notifications for budgets, bills and recaps"
+    }
+  },
+  {
+    "source": "fintellium",
+    "target": "pdf-reports",
+    "type": "applies",
+    "description": "Cash-flow reports export to PDF and CSV.",
+    "strength": 3,
+    "evidence": {
+      "section": "fintellium",
+      "quote": "six-month cash-flow reports and PDF/CSV export"
+    }
+  },
+  {
+    "source": "fintellium",
+    "target": "llms",
+    "type": "applies",
+    "description": "Its assistant answers questions using the user's own data.",
+    "strength": 3,
+    "evidence": {
+      "section": "ai",
+      "quote": "AI-powered assistant that answers questions using the user’s own data"
+    }
+  },
+  {
+    "source": "malamap",
+    "target": "react-native",
+    "type": "uses",
+    "description": "Malamap lists React Native in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "malamap",
+      "quote": "React Native"
+    }
+  },
+  {
+    "source": "malamap",
+    "target": "typescript",
+    "type": "uses",
+    "description": "Malamap lists TypeScript in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "malamap",
+      "quote": "TypeScript"
+    }
+  },
+  {
+    "source": "malamap",
+    "target": "azure",
+    "type": "uses",
+    "description": "The whole backend runs on Microsoft Azure.",
+    "strength": 3,
+    "evidence": {
+      "section": "malamap",
+      "quote": "on a full Microsoft Azure backend"
+    }
+  },
+  {
+    "source": "malamap",
+    "target": "azure-functions",
+    "type": "uses",
+    "description": "The API runs on Azure Functions.",
+    "strength": 3,
+    "evidence": {
+      "section": "malamap",
+      "quote": "an API on Azure Functions"
+    }
+  },
+  {
+    "source": "malamap",
+    "target": "azure-sql",
+    "type": "uses",
+    "description": "Data is stored in Azure SQL.",
+    "strength": 3,
+    "evidence": {
+      "section": "malamap",
+      "quote": "data in Azure SQL and Blob Storage"
+    }
+  },
+  {
+    "source": "malamap",
+    "target": "blob-storage",
+    "type": "uses",
+    "description": "Data is stored in Blob Storage.",
+    "strength": 3,
+    "evidence": {
+      "section": "malamap",
+      "quote": "data in Azure SQL and Blob Storage"
+    }
+  },
+  {
+    "source": "malamap",
+    "target": "entra",
+    "type": "uses",
+    "description": "People sign in with Microsoft Entra External ID.",
+    "strength": 3,
+    "evidence": {
+      "section": "malamap",
+      "quote": "Sign-in with Microsoft Entra External ID"
+    }
+  },
+  {
+    "source": "malamap",
+    "target": "azure-maps",
+    "type": "uses",
+    "description": "Map views come from Azure Maps.",
+    "strength": 3,
+    "evidence": {
+      "section": "malamap",
+      "quote": "maps from Azure Maps"
+    }
+  },
+  {
+    "source": "malamap",
+    "target": "notification-hubs",
+    "type": "uses",
+    "description": "Push goes through Notification Hubs.",
+    "strength": 3,
+    "evidence": {
+      "section": "malamap",
+      "quote": "push through Notification Hubs"
+    }
+  },
+  {
+    "source": "malamap",
+    "target": "push-notifications",
+    "type": "applies",
+    "description": "Push is part of the planned backend.",
+    "strength": 3,
+    "evidence": {
+      "section": "malamap",
+      "quote": "push through Notification Hubs"
+    }
+  },
+  {
+    "source": "glucose-dashboard",
+    "target": "rest-apis",
+    "type": "uses",
+    "description": "Glucose monitoring dashboard lists REST APIs in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "glucose-dashboard",
+      "quote": "REST APIs"
+    }
+  },
+  {
+    "source": "glucose-dashboard",
+    "target": "nightscout",
+    "type": "uses",
+    "description": "Readings flow into a self-hosted Nightscout server.",
+    "strength": 3,
+    "evidence": {
+      "section": "glucose-dashboard",
+      "quote": "flow into a self-hosted Nightscout server"
+    }
+  },
+  {
+    "source": "glucose-dashboard",
+    "target": "ottai-cgm",
+    "type": "uses",
+    "description": "The Ottai app supplies the readings.",
+    "strength": 3,
+    "evidence": {
+      "section": "glucose-dashboard",
+      "quote": "Connected the Ottai app to a self-hosted Nightscout instance"
+    }
+  },
+  {
+    "source": "glucose-dashboard",
+    "target": "railway",
+    "type": "uses",
+    "description": "Nightscout is hosted on Railway.",
+    "strength": 3,
+    "evidence": {
+      "section": "glucose-dashboard",
+      "quote": "self-hosted Nightscout instance on Railway"
+    }
+  },
+  {
+    "source": "glucose-dashboard",
+    "target": "mongodb",
+    "type": "uses",
+    "description": "MongoDB stores the readings.",
+    "strength": 3,
+    "evidence": {
+      "section": "glucose-dashboard",
+      "quote": "backed by MongoDB"
+    }
+  },
+  {
+    "source": "glucose-dashboard",
+    "target": "dashboards",
+    "type": "applies",
+    "description": "A custom web dashboard shows trends at a glance.",
+    "strength": 3,
+    "evidence": {
+      "section": "glucose-dashboard",
+      "quote": "Built a custom web dashboard on top of the Nightscout data"
+    }
+  },
+  {
+    "source": "glucose-dashboard",
+    "target": "data-visualisation",
+    "type": "applies",
+    "description": "Highs and lows are easy to spot at a glance.",
+    "strength": 3,
+    "evidence": {
+      "section": "glucose-dashboard",
+      "quote": "makes highs and lows easy to spot at a glance"
+    }
+  },
+  {
+    "source": "glucose-dashboard",
+    "target": "pdf-reports",
+    "type": "applies",
+    "description": "Weeks of readings become a PDF for doctor visits.",
+    "strength": 3,
+    "evidence": {
+      "section": "glucose-dashboard",
+      "quote": "Automated PDF report extraction"
+    }
+  },
+  {
+    "source": "rn-diagnostics",
+    "target": "react-native",
+    "type": "uses",
+    "description": "react-native-diagnostics lists React Native in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "rn-diagnostics",
+      "quote": "React Native"
+    }
+  },
+  {
+    "source": "rn-diagnostics",
+    "target": "typescript",
+    "type": "uses",
+    "description": "react-native-diagnostics lists TypeScript in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "rn-diagnostics",
+      "quote": "TypeScript"
+    }
+  },
+  {
+    "source": "rn-diagnostics",
+    "target": "jest",
+    "type": "uses",
+    "description": "react-native-diagnostics lists Jest in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "rn-diagnostics",
+      "quote": "Jest"
+    }
+  },
+  {
+    "source": "rn-diagnostics",
+    "target": "kotlin",
+    "type": "uses",
+    "description": "The Android side is written in Kotlin.",
+    "strength": 3,
+    "evidence": {
+      "section": "rn-diagnostics",
+      "quote": "TurboModule · Kotlin & Objective-C++"
+    }
+  },
+  {
+    "source": "rn-diagnostics",
+    "target": "objective-cpp",
+    "type": "uses",
+    "description": "The iOS side is written in Objective-C++.",
+    "strength": 3,
+    "evidence": {
+      "section": "rn-diagnostics",
+      "quote": "TurboModule · Kotlin & Objective-C++"
+    }
+  },
+  {
+    "source": "rn-diagnostics",
+    "target": "turbomodules",
+    "type": "uses",
+    "description": "Built as a typed TurboModule.",
+    "strength": 3,
+    "evidence": {
+      "section": "rn-diagnostics",
+      "quote": "built as a typed TurboModule"
+    }
+  },
+  {
+    "source": "rn-diagnostics",
+    "target": "new-architecture",
+    "type": "applies",
+    "description": "Made for React Native's New Architecture.",
+    "strength": 3,
+    "evidence": {
+      "section": "rn-diagnostics",
+      "quote": "for the New Architecture"
+    }
+  },
+  {
+    "source": "rn-diagnostics",
+    "target": "npm",
+    "type": "released-on",
+    "description": "Published on npm.",
+    "strength": 3,
+    "evidence": {
+      "section": "rn-diagnostics",
+      "quote": "Published on npm"
+    }
+  },
+  {
+    "source": "rn-diagnostics",
+    "target": "open-source",
+    "type": "applies",
+    "description": "An open-source library.",
+    "strength": 3,
+    "evidence": {
+      "section": "rn-diagnostics",
+      "quote": "Open-source library"
+    }
+  },
+  {
+    "source": "rn-diagnostics",
+    "target": "native-android",
+    "type": "applies",
+    "description": "Includes a native Android implementation.",
+    "strength": 3,
+    "evidence": {
+      "section": "rn-diagnostics",
+      "quote": "Native implementations for iOS and Android"
+    }
+  },
+  {
+    "source": "rn-diagnostics",
+    "target": "native-ios",
+    "type": "applies",
+    "description": "Includes a native iOS implementation.",
+    "strength": 3,
+    "evidence": {
+      "section": "rn-diagnostics",
+      "quote": "Native implementations for iOS and Android"
+    }
+  },
+  {
+    "source": "rn-diagnostics",
+    "target": "expo",
+    "type": "supports",
+    "description": "Works with Expo development builds.",
+    "strength": 3,
+    "evidence": {
+      "section": "rn-diagnostics",
+      "quote": "compatible with Expo development builds"
+    }
+  },
+  {
+    "source": "rn-diagnostics",
+    "target": "monitoring",
+    "type": "applies",
+    "description": "Shows FPS, CPU, memory and other metrics live.",
+    "strength": 3,
+    "evidence": {
+      "section": "rn-diagnostics",
+      "quote": "Drop-in overlay showing FPS, CPU, memory and other device metrics"
+    }
+  },
+  {
+    "source": "mobile-maths",
+    "target": "react-native",
+    "type": "uses",
+    "description": "Mobile Maths lists React Native in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "mobile-maths",
+      "quote": "React Native"
+    }
+  },
+  {
+    "source": "mobile-maths",
+    "target": "typescript",
+    "type": "uses",
+    "description": "Mobile Maths lists TypeScript in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "mobile-maths",
+      "quote": "TypeScript"
+    }
+  },
+  {
+    "source": "mobile-maths",
+    "target": "zustand",
+    "type": "uses",
+    "description": "Mobile Maths lists Zustand in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "mobile-maths",
+      "quote": "Zustand"
+    }
+  },
+  {
+    "source": "mobile-maths",
+    "target": "firebase",
+    "type": "uses",
+    "description": "Mobile Maths lists Firebase in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "mobile-maths",
+      "quote": "Firebase"
+    }
+  },
+  {
+    "source": "mobile-maths",
+    "target": "cloud-functions",
+    "type": "uses",
+    "description": "Cloud Functions sit behind the subscription payments.",
+    "strength": 3,
+    "evidence": {
+      "section": "mobile-maths",
+      "quote": "backed by Firebase Cloud Functions"
+    }
+  },
+  {
+    "source": "mobile-maths",
+    "target": "payment-gateways",
+    "type": "applies",
+    "description": "Subscriptions are paid through a payment gateway.",
+    "strength": 3,
+    "evidence": {
+      "section": "mobile-maths",
+      "quote": "Subscription payments through a payment gateway"
+    }
+  },
+  {
+    "source": "taste-of-tamil-nadu",
+    "target": "react-native",
+    "type": "uses",
+    "description": "Taste of Tamil Nadu lists React Native in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "taste-of-tamil-nadu",
+      "quote": "React Native"
+    }
+  },
+  {
+    "source": "taste-of-tamil-nadu",
+    "target": "typescript",
+    "type": "uses",
+    "description": "Taste of Tamil Nadu lists TypeScript in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "taste-of-tamil-nadu",
+      "quote": "TypeScript"
+    }
+  },
+  {
+    "source": "taste-of-tamil-nadu",
+    "target": "jest",
+    "type": "uses",
+    "description": "Taste of Tamil Nadu lists Jest in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "taste-of-tamil-nadu",
+      "quote": "Jest"
+    }
+  },
+  {
+    "source": "ultimate-3d-racing",
+    "target": "react",
+    "type": "uses",
+    "description": "Ultimate 3D Racing lists React in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "ultimate-3d-racing",
+      "quote": "React"
+    }
+  },
+  {
+    "source": "ultimate-3d-racing",
+    "target": "typescript",
+    "type": "uses",
+    "description": "Ultimate 3D Racing lists TypeScript in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "ultimate-3d-racing",
+      "quote": "TypeScript"
+    }
+  },
+  {
+    "source": "ultimate-3d-racing",
+    "target": "threejs",
+    "type": "uses",
+    "description": "Ultimate 3D Racing lists three.js in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "ultimate-3d-racing",
+      "quote": "three.js"
+    }
+  },
+  {
+    "source": "ultimate-3d-racing",
+    "target": "rapier",
+    "type": "uses",
+    "description": "Ultimate 3D Racing lists Rapier physics in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "ultimate-3d-racing",
+      "quote": "Rapier physics"
+    }
+  },
+  {
+    "source": "ultimate-3d-racing",
+    "target": "web-audio",
+    "type": "uses",
+    "description": "Ultimate 3D Racing lists Web Audio in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "ultimate-3d-racing",
+      "quote": "Web Audio"
+    }
+  },
+  {
+    "source": "ultimate-3d-racing",
+    "target": "browser-games",
+    "type": "applies",
+    "description": "Plays in the browser.",
+    "strength": 3,
+    "evidence": {
+      "section": "ultimate-3d-racing",
+      "quote": "Plays in your browser"
+    }
+  },
+  {
+    "source": "kapcai-rush",
+    "target": "javascript",
+    "type": "uses",
+    "description": "Kapcai Rush lists JavaScript in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "kapcai-rush",
+      "quote": "JavaScript"
+    }
+  },
+  {
+    "source": "kapcai-rush",
+    "target": "threejs",
+    "type": "uses",
+    "description": "Kapcai Rush lists three.js in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "kapcai-rush",
+      "quote": "three.js"
+    }
+  },
+  {
+    "source": "kapcai-rush",
+    "target": "blender",
+    "type": "uses",
+    "description": "Kapcai Rush lists Blender in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "kapcai-rush",
+      "quote": "Blender"
+    }
+  },
+  {
+    "source": "kapcai-rush",
+    "target": "web-audio",
+    "type": "uses",
+    "description": "Kapcai Rush lists Web Audio in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "kapcai-rush",
+      "quote": "Web Audio"
+    }
+  },
+  {
+    "source": "kapcai-rush",
+    "target": "browser-games",
+    "type": "applies",
+    "description": "Plays in the browser.",
+    "strength": 3,
+    "evidence": {
+      "section": "kapcai-rush",
+      "quote": "Plays in your browser"
+    }
+  },
+  {
+    "source": "haven",
+    "target": "threejs",
+    "type": "uses",
+    "description": "HAVEN lists three.js in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "haven",
+      "quote": "three.js"
+    }
+  },
+  {
+    "source": "haven",
+    "target": "webgpu",
+    "type": "uses",
+    "description": "HAVEN lists WebGPU in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "haven",
+      "quote": "WebGPU"
+    }
+  },
+  {
+    "source": "haven",
+    "target": "tsl",
+    "type": "uses",
+    "description": "HAVEN lists TSL shaders in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "haven",
+      "quote": "TSL shaders"
+    }
+  },
+  {
+    "source": "haven",
+    "target": "custom-physics",
+    "type": "uses",
+    "description": "HAVEN lists Custom physics in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "haven",
+      "quote": "Custom physics"
+    }
+  },
+  {
+    "source": "haven",
+    "target": "web-audio",
+    "type": "uses",
+    "description": "HAVEN lists Web Audio in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "haven",
+      "quote": "Web Audio"
+    }
+  },
+  {
+    "source": "haven",
+    "target": "vite",
+    "type": "uses",
+    "description": "HAVEN lists Vite in its stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "haven",
+      "quote": "Vite"
+    }
+  },
+  {
+    "source": "haven",
+    "target": "browser-games",
+    "type": "applies",
+    "description": "Plays in the browser.",
+    "strength": 3,
+    "evidence": {
+      "section": "haven",
+      "quote": "Plays in your browser"
+    }
+  },
+  {
+    "source": "neon-snake",
+    "target": "browser-games",
+    "type": "applies",
+    "description": "Plays in the browser in one click.",
+    "strength": 3,
+    "evidence": {
+      "section": "neon-snake",
+      "quote": "Browser game · Play in one click"
+    }
+  },
+  {
+    "source": "custom-llm",
+    "target": "llms",
+    "type": "applies",
+    "description": "A custom language model was fine-tuned for it.",
+    "strength": 3,
+    "evidence": {
+      "section": "ai",
+      "quote": "Fine-tuned a custom language model"
+    }
+  },
+  {
+    "source": "custom-llm",
+    "target": "fine-tuning",
+    "type": "applies",
+    "description": "The model was fine-tuned for the assistant.",
+    "strength": 3,
+    "evidence": {
+      "section": "ai",
+      "quote": "Fine-tuned a custom language model"
+    }
+  },
+  {
+    "source": "custom-llm",
+    "target": "on-device-inference",
+    "type": "applies",
+    "description": "Running the model on the device was explored.",
+    "strength": 3,
+    "evidence": {
+      "section": "ai",
+      "quote": "Explored both on-device and cloud inference on AWS"
+    }
+  },
+  {
+    "source": "custom-llm",
+    "target": "aws",
+    "type": "uses",
+    "description": "Cloud inference was explored on AWS.",
+    "strength": 3,
+    "evidence": {
+      "section": "ai",
+      "quote": "cloud inference on AWS"
+    }
+  },
+  {
+    "source": "ai-code-review",
+    "target": "bedrock",
+    "type": "uses",
+    "description": "Claude runs on Amazon Bedrock.",
+    "strength": 3,
+    "evidence": {
+      "section": "ai",
+      "quote": "using Claude on Amazon Bedrock"
+    }
+  },
+  {
+    "source": "ai-code-review",
+    "target": "claude",
+    "type": "uses",
+    "description": "Claude writes the reviews.",
+    "strength": 3,
+    "evidence": {
+      "section": "ai",
+      "quote": "using Claude on Amazon Bedrock"
+    }
+  },
+  {
+    "source": "ai-code-review",
+    "target": "code-review",
+    "type": "applies",
+    "description": "Pull requests are reviewed automatically.",
+    "strength": 3,
+    "evidence": {
+      "section": "ai",
+      "quote": "Automated pull-request reviews"
+    }
+  },
+  {
+    "source": "ai-cloud-environment",
+    "target": "aws",
+    "type": "uses",
+    "description": "Built as a dedicated AWS environment.",
+    "strength": 3,
+    "evidence": {
+      "section": "ai",
+      "quote": "dedicated AWS environment for AI development"
+    }
+  },
+  {
+    "source": "ai-cloud-environment",
+    "target": "ai-guardrails",
+    "type": "applies",
+    "description": "Budget alerts and safeguards limit the cost.",
+    "strength": 3,
+    "evidence": {
+      "section": "ai",
+      "quote": "budget alerts and automatic safeguards"
+    }
+  },
+  {
+    "source": "firestore",
+    "target": "firebase",
+    "type": "part-of",
+    "description": "Firestore is one of the Firebase services listed.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Firebase (Auth, Firestore, RTDB, FCM, Cloud Functions, Remote Config)"
+    }
+  },
+  {
+    "source": "firebase-auth",
+    "target": "firebase",
+    "type": "part-of",
+    "description": "Firebase Auth is one of the Firebase services listed.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Firebase (Auth, Firestore, RTDB, FCM, Cloud Functions, Remote Config)"
+    }
+  },
+  {
+    "source": "realtime-database",
+    "target": "firebase",
+    "type": "part-of",
+    "description": "Realtime Database is one of the Firebase services listed.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Firebase (Auth, Firestore, RTDB, FCM, Cloud Functions, Remote Config)"
+    }
+  },
+  {
+    "source": "fcm",
+    "target": "firebase",
+    "type": "part-of",
+    "description": "Firebase Cloud Messaging is one of the Firebase services listed.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Firebase (Auth, Firestore, RTDB, FCM, Cloud Functions, Remote Config)"
+    }
+  },
+  {
+    "source": "cloud-functions",
+    "target": "firebase",
+    "type": "part-of",
+    "description": "Cloud Functions is one of the Firebase services listed.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Firebase (Auth, Firestore, RTDB, FCM, Cloud Functions, Remote Config)"
+    }
+  },
+  {
+    "source": "remote-config",
+    "target": "firebase",
+    "type": "part-of",
+    "description": "Remote Config is one of the Firebase services listed.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Firebase (Auth, Firestore, RTDB, FCM, Cloud Functions, Remote Config)"
+    }
+  },
+  {
+    "source": "postgres",
+    "target": "supabase",
+    "type": "part-of",
+    "description": "Postgres is part of the Supabase stack listed.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Supabase (Postgres, RLS, Auth, Edge Functions)"
+    }
+  },
+  {
+    "source": "row-level-security",
+    "target": "supabase",
+    "type": "part-of",
+    "description": "Row-level security is part of the Supabase stack listed.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Supabase (Postgres, RLS, Auth, Edge Functions)"
+    }
+  },
+  {
+    "source": "edge-functions",
+    "target": "supabase",
+    "type": "part-of",
+    "description": "Supabase Edge Functions run on Supabase.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Supabase (Postgres, RLS, Auth, Edge Functions)"
+    }
+  },
+  {
+    "source": "row-level-security",
+    "target": "postgres",
+    "type": "relates-to",
+    "description": "Row-level security is listed with Postgres.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Supabase (Postgres, RLS, Auth, Edge Functions)"
+    }
+  },
+  {
+    "source": "aws-lambda",
+    "target": "aws",
+    "type": "part-of",
+    "description": "AWS Lambda is one of the AWS services listed.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "AWS Lambda · API Gateway · S3"
+    }
+  },
+  {
+    "source": "api-gateway",
+    "target": "aws",
+    "type": "part-of",
+    "description": "API Gateway is one of the AWS services listed.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "AWS Lambda · API Gateway · S3"
+    }
+  },
+  {
+    "source": "s3",
+    "target": "aws",
+    "type": "part-of",
+    "description": "Amazon S3 is one of the AWS services listed.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "AWS Lambda · API Gateway · S3"
+    }
+  },
+  {
+    "source": "cognito",
+    "target": "aws",
+    "type": "part-of",
+    "description": "Amazon Cognito is one of the AWS services listed.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Amazon Cognito · IAM · CloudWatch"
+    }
+  },
+  {
+    "source": "iam",
+    "target": "aws",
+    "type": "part-of",
+    "description": "AWS IAM is one of the AWS services listed.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Amazon Cognito · IAM · CloudWatch"
+    }
+  },
+  {
+    "source": "cloudwatch",
+    "target": "aws",
+    "type": "part-of",
+    "description": "CloudWatch is one of the AWS services listed.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Amazon Cognito · IAM · CloudWatch"
+    }
+  },
+  {
+    "source": "eventbridge",
+    "target": "aws",
+    "type": "part-of",
+    "description": "EventBridge is an AWS service in the AI toolkit.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "AWS Lambda · EventBridge"
+    }
+  },
+  {
+    "source": "eventbridge",
+    "target": "aws-lambda",
+    "type": "relates-to",
+    "description": "Listed together in the AI toolkit.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "AWS Lambda · EventBridge"
+    }
+  },
+  {
+    "source": "bedrock",
+    "target": "aws",
+    "type": "part-of",
+    "description": "Amazon Bedrock is an AWS service.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Amazon Bedrock"
+    }
+  },
+  {
+    "source": "azure-functions",
+    "target": "azure",
+    "type": "part-of",
+    "description": "Azure Functions is part of the Azure backend.",
+    "strength": 2,
+    "evidence": {
+      "section": "malamap",
+      "quote": "an API on Azure Functions"
+    }
+  },
+  {
+    "source": "azure-sql",
+    "target": "azure",
+    "type": "part-of",
+    "description": "Azure SQL is part of the Azure backend.",
+    "strength": 2,
+    "evidence": {
+      "section": "malamap",
+      "quote": "data in Azure SQL and Blob Storage"
+    }
+  },
+  {
+    "source": "blob-storage",
+    "target": "azure",
+    "type": "part-of",
+    "description": "Blob Storage is part of the Azure backend.",
+    "strength": 2,
+    "evidence": {
+      "section": "malamap",
+      "quote": "data in Azure SQL and Blob Storage"
+    }
+  },
+  {
+    "source": "entra",
+    "target": "azure",
+    "type": "part-of",
+    "description": "Entra External ID is part of the Azure backend.",
+    "strength": 2,
+    "evidence": {
+      "section": "malamap",
+      "quote": "Sign-in with Microsoft Entra External ID"
+    }
+  },
+  {
+    "source": "azure-maps",
+    "target": "azure",
+    "type": "part-of",
+    "description": "Azure Maps is part of the Azure backend.",
+    "strength": 2,
+    "evidence": {
+      "section": "malamap",
+      "quote": "maps from Azure Maps"
+    }
+  },
+  {
+    "source": "notification-hubs",
+    "target": "azure",
+    "type": "part-of",
+    "description": "Notification Hubs is part of the Azure backend.",
+    "strength": 2,
+    "evidence": {
+      "section": "malamap",
+      "quote": "push through Notification Hubs"
+    }
+  },
+  {
+    "source": "azure-mcp",
+    "target": "azure",
+    "type": "connects",
+    "description": "Connects the AI agents to Azure.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Azure MCP"
+    }
+  },
+  {
+    "source": "azure-devops",
+    "target": "azure",
+    "type": "relates-to",
+    "description": "A Microsoft Azure product in the agent stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Azure DevOps"
+    }
+  },
+  {
+    "source": "mongodb-atlas",
+    "target": "mongodb",
+    "type": "relates-to",
+    "description": "Hosted MongoDB.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "MongoDB Atlas"
+    }
+  },
+  {
+    "source": "hitpay",
+    "target": "payment-gateways",
+    "type": "part-of",
+    "description": "HitPay is the payment gateway listed.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Payment gateways (HitPay)"
+    }
+  },
+  {
+    "source": "java",
+    "target": "native-android",
+    "type": "part-of",
+    "description": "Java is used for native Android work.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Native Android (Java, Kotlin, Android SDK)"
+    }
+  },
+  {
+    "source": "kotlin",
+    "target": "native-android",
+    "type": "part-of",
+    "description": "Kotlin is used for native Android work.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Native Android (Java, Kotlin, Android SDK)"
+    }
+  },
+  {
+    "source": "android-sdk",
+    "target": "native-android",
+    "type": "part-of",
+    "description": "The Android SDK is used for native Android work.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Native Android (Java, Kotlin, Android SDK)"
+    }
+  },
+  {
+    "source": "swift",
+    "target": "native-ios",
+    "type": "part-of",
+    "description": "Swift is used for native iOS work.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "iOS (Swift, Objective-C)"
+    }
+  },
+  {
+    "source": "objective-c",
+    "target": "native-ios",
+    "type": "part-of",
+    "description": "Objective-C is used for native iOS work.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "iOS (Swift, Objective-C)"
+    }
+  },
+  {
+    "source": "turbomodules",
+    "target": "new-architecture",
+    "type": "supports",
+    "description": "TurboModules are listed with the New Architecture.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "New Architecture · TurboModules"
+    }
+  },
+  {
+    "source": "new-architecture",
+    "target": "react-native",
+    "type": "supports",
+    "description": "Production React Native apps on the New Architecture.",
+    "strength": 2,
+    "evidence": {
+      "section": "about",
+      "quote": "React Native Production apps for Android & iOS, New Architecture"
+    }
+  },
+  {
+    "source": "mmkv",
+    "target": "offline-first",
+    "type": "supports",
+    "description": "MMKV stores the offline-first data.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Offline-first data (MMKV)"
+    }
+  },
+  {
+    "source": "fcm",
+    "target": "push-notifications",
+    "type": "supports",
+    "description": "Push notifications are sent through FCM.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Push notifications (FCM / HMS)"
+    }
+  },
+  {
+    "source": "hms",
+    "target": "push-notifications",
+    "type": "supports",
+    "description": "Push notifications on Huawei devices go through HMS.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Push notifications (FCM / HMS)"
+    }
+  },
+  {
+    "source": "ble",
+    "target": "device-pairing",
+    "type": "supports",
+    "description": "Devices are paired over Bluetooth Low Energy.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "BLE device pairing & onboarding"
+    }
+  },
+  {
+    "source": "figma",
+    "target": "figma-to-code",
+    "type": "supports",
+    "description": "Figma designs are turned into code.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Figma-to-code"
+    }
+  },
+  {
+    "source": "github-actions",
+    "target": "ci-cd",
+    "type": "supports",
+    "description": "GitHub Actions is a CI/CD tool in the agent stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Testing & CI/CD Playwright GitHub Actions Bitrise Azure DevOps"
+    }
+  },
+  {
+    "source": "bitrise",
+    "target": "ci-cd",
+    "type": "supports",
+    "description": "Bitrise runs CI/CD.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Bitrise CI/CD"
+    }
+  },
+  {
+    "source": "azure-devops",
+    "target": "ci-cd",
+    "type": "supports",
+    "description": "Azure DevOps is a CI/CD tool in the agent stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Testing & CI/CD Playwright GitHub Actions Bitrise Azure DevOps"
+    }
+  },
+  {
+    "source": "ci-cd",
+    "target": "app-releases",
+    "type": "supports",
+    "description": "CI/CD pipelines and store releases are run together.",
+    "strength": 2,
+    "evidence": {
+      "section": "about",
+      "quote": "Release workflows CI/CD and App Store, Play & AppGallery releases"
+    }
+  },
+  {
+    "source": "app-store-connect",
+    "target": "app-releases",
+    "type": "supports",
+    "description": "Releases go to the App Store.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "App Store, Play Store & AppGallery releases"
+    }
+  },
+  {
+    "source": "google-play",
+    "target": "app-releases",
+    "type": "supports",
+    "description": "Releases go to Google Play.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "App Store, Play Store & AppGallery releases"
+    }
+  },
+  {
+    "source": "appgallery",
+    "target": "app-releases",
+    "type": "supports",
+    "description": "Releases go to Huawei AppGallery.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "App Store, Play Store & AppGallery releases"
+    }
+  },
+  {
+    "source": "fastlane",
+    "target": "app-releases",
+    "type": "supports",
+    "description": "Fastlane is a release tool in the agent stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Release & monitoring App Store Connect Google Play Console Huawei AppGallery Fastlane"
+    }
+  },
+  {
+    "source": "firebase-app-distribution",
+    "target": "firebase",
+    "type": "supports",
+    "description": "A Firebase service for test builds.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Firebase App Distribution"
+    }
+  },
+  {
+    "source": "sentry",
+    "target": "monitoring",
+    "type": "supports",
+    "description": "Sentry covers errors, performance and logs.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Sentry (error monitoring, performance, logs)"
+    }
+  },
+  {
+    "source": "datadog",
+    "target": "monitoring",
+    "type": "supports",
+    "description": "Datadog is listed with the monitoring tools.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Release & monitoring App Store Connect Google Play Console Huawei AppGallery Fastlane Sentry Datadog"
+    }
+  },
+  {
+    "source": "jest",
+    "target": "testing",
+    "type": "supports",
+    "description": "Jest is listed for testing.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Jest · Maestro · on-device debugging"
+    }
+  },
+  {
+    "source": "maestro",
+    "target": "testing",
+    "type": "supports",
+    "description": "Maestro is listed for testing.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "Jest · Maestro · on-device debugging"
+    }
+  },
+  {
+    "source": "playwright",
+    "target": "testing",
+    "type": "supports",
+    "description": "Playwright is a testing tool in the agent stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Testing & CI/CD Playwright"
+    }
+  },
+  {
+    "source": "rn-upgrades",
+    "target": "react-native",
+    "type": "supports",
+    "description": "Keeps React Native itself up to date.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "React Native version upgrades"
+    }
+  },
+  {
+    "source": "pytorch",
+    "target": "fine-tuning",
+    "type": "supports",
+    "description": "PyTorch is listed with LoRA fine-tuning.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "PyTorch · LoRA fine-tuning"
+    }
+  },
+  {
+    "source": "executorch",
+    "target": "on-device-inference",
+    "type": "supports",
+    "description": "ExecuTorch runs models on the device.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "On-device inference (ExecuTorch)"
+    }
+  },
+  {
+    "source": "a2a",
+    "target": "ai-agents",
+    "type": "supports",
+    "description": "Agents hand work to each other through A2A.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Coordinate agents agent to agent (A2A): one plans, others build, test and review"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "ai-agents",
+    "type": "supports",
+    "description": "MCP connects the agents to real tools.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Connect AI agents to my real tools through MCP (Model Context Protocol) servers"
+    }
+  },
+  {
+    "source": "ai-agents",
+    "target": "agentic-development",
+    "type": "supports",
+    "description": "Agents are coordinated as part of the daily workflow.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Coordinate agents agent to agent (A2A): one plans, others build, test and review, and I approve what ships"
+    }
+  },
+  {
+    "source": "claude-code",
+    "target": "agentic-development",
+    "type": "supports",
+    "description": "Claude Code is used every day to write, refactor, debug and review code.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Run AI coding agents such as Claude Code and GitHub Copilot every day"
+    }
+  },
+  {
+    "source": "github-copilot",
+    "target": "agentic-development",
+    "type": "supports",
+    "description": "GitHub Copilot is used every day to write, refactor, debug and review code.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Run AI coding agents such as Claude Code and GitHub Copilot every day"
+    }
+  },
+  {
+    "source": "testing",
+    "target": "agentic-development",
+    "type": "supports",
+    "description": "Everything the agents write is tested before it ships.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Review and test everything the agents write before it ships"
+    }
+  },
+  {
+    "source": "code-review",
+    "target": "agentic-development",
+    "type": "supports",
+    "description": "Everything the agents write is reviewed before it ships.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Review and test everything the agents write before it ships"
+    }
+  },
+  {
+    "source": "claude",
+    "target": "ai-agents",
+    "type": "supports",
+    "description": "Claude runs as cloud agents across apps.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Claude Cloud agents & connectors across my apps"
+    }
+  },
+  {
+    "source": "claude-duet",
+    "target": "ai-agents",
+    "type": "supports",
+    "description": "A personal AI agent.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Claude Duet Personal AI agent for my tasks, mail & calendar"
+    }
+  },
+  {
+    "source": "cursor",
+    "target": "ai-agents",
+    "type": "supports",
+    "description": "Listed among the AI agents, as used previously.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Cursor × Grok Previously: Cursor’s Grok coding model"
+    }
+  },
+  {
+    "source": "claude",
+    "target": "llms",
+    "type": "supports",
+    "description": "Claude is used through LLM APIs.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "LLM APIs · Claude"
+    }
+  },
+  {
+    "source": "tsl",
+    "target": "threejs",
+    "type": "supports",
+    "description": "TSL is three.js's shader language.",
+    "strength": 2,
+    "evidence": {
+      "section": "haven",
+      "quote": "three.js WebGPU TSL shaders"
+    }
+  },
+  {
+    "source": "tsl",
+    "target": "webgpu",
+    "type": "supports",
+    "description": "Listed together in the HAVEN stack.",
+    "strength": 2,
+    "evidence": {
+      "section": "haven",
+      "quote": "three.js WebGPU TSL shaders"
+    }
+  },
+  {
+    "source": "react",
+    "target": "figma-to-code",
+    "type": "supports",
+    "description": "Both are listed under frontend and UI.",
+    "strength": 2,
+    "evidence": {
+      "section": "skills",
+      "quote": "React Figma-to-code"
+    }
+  },
+  {
+    "source": "gmail",
+    "target": "google-workspace",
+    "type": "part-of",
+    "description": "Gmail is part of Google Workspace.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "Google Workspace Gmail Google Calendar Google Drive Google Docs Google Sheets Google Slides"
+    }
+  },
+  {
+    "source": "google-calendar",
+    "target": "google-workspace",
+    "type": "part-of",
+    "description": "Google Calendar is part of Google Workspace.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "Google Workspace Gmail Google Calendar Google Drive Google Docs Google Sheets Google Slides"
+    }
+  },
+  {
+    "source": "google-drive",
+    "target": "google-workspace",
+    "type": "part-of",
+    "description": "Google Drive is part of Google Workspace.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "Google Workspace Gmail Google Calendar Google Drive Google Docs Google Sheets Google Slides"
+    }
+  },
+  {
+    "source": "google-docs",
+    "target": "google-workspace",
+    "type": "part-of",
+    "description": "Google Docs is part of Google Workspace.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "Google Workspace Gmail Google Calendar Google Drive Google Docs Google Sheets Google Slides"
+    }
+  },
+  {
+    "source": "google-sheets",
+    "target": "google-workspace",
+    "type": "part-of",
+    "description": "Google Sheets is part of Google Workspace.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "Google Workspace Gmail Google Calendar Google Drive Google Docs Google Sheets Google Slides"
+    }
+  },
+  {
+    "source": "google-slides",
+    "target": "google-workspace",
+    "type": "part-of",
+    "description": "Google Slides is part of Google Workspace.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "Google Workspace Gmail Google Calendar Google Drive Google Docs Google Sheets Google Slides"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "github",
+    "type": "connects",
+    "description": "GitHub is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "figma",
+    "type": "connects",
+    "description": "Figma is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "xcode",
+    "type": "connects",
+    "description": "Xcode is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "android-studio",
+    "type": "connects",
+    "description": "Android Studio is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "expo",
+    "type": "connects",
+    "description": "Expo is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "postman",
+    "type": "connects",
+    "description": "Postman is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "docker",
+    "type": "connects",
+    "description": "Docker is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "npm",
+    "type": "connects",
+    "description": "npm is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "supabase",
+    "type": "connects",
+    "description": "Supabase is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "firebase",
+    "type": "connects",
+    "description": "Firebase is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "mongodb-atlas",
+    "type": "connects",
+    "description": "MongoDB Atlas is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "vercel",
+    "type": "connects",
+    "description": "Vercel is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "railway",
+    "type": "connects",
+    "description": "Railway is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "cloudflare",
+    "type": "connects",
+    "description": "Cloudflare is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "azure-mcp",
+    "type": "connects",
+    "description": "Azure MCP is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "stripe",
+    "type": "connects",
+    "description": "Stripe is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "revenuecat",
+    "type": "connects",
+    "description": "RevenueCat is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "app-store-connect",
+    "type": "connects",
+    "description": "App Store Connect is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "google-play",
+    "type": "connects",
+    "description": "Google Play Console is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "appgallery",
+    "type": "connects",
+    "description": "Huawei AppGallery is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "fastlane",
+    "type": "connects",
+    "description": "Fastlane is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "sentry",
+    "type": "connects",
+    "description": "Sentry is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "datadog",
+    "type": "connects",
+    "description": "Datadog is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "playwright",
+    "type": "connects",
+    "description": "Playwright is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "github-actions",
+    "type": "connects",
+    "description": "GitHub Actions is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "bitrise",
+    "type": "connects",
+    "description": "Bitrise is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "azure-devops",
+    "type": "connects",
+    "description": "Azure DevOps is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "context7",
+    "type": "connects",
+    "description": "Context7 docs is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "microsoft-learn",
+    "type": "connects",
+    "description": "Microsoft Learn is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "hugging-face",
+    "type": "connects",
+    "description": "Hugging Face is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "jira",
+    "type": "connects",
+    "description": "Jira is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "confluence",
+    "type": "connects",
+    "description": "Confluence is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "linear",
+    "type": "connects",
+    "description": "Linear is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "clickup",
+    "type": "connects",
+    "description": "ClickUp is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "notion",
+    "type": "connects",
+    "description": "Notion is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "obsidian",
+    "type": "connects",
+    "description": "Obsidian is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "microsoft-365",
+    "type": "connects",
+    "description": "Microsoft 365 is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "google-workspace",
+    "type": "connects",
+    "description": "Google Workspace is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "elevenlabs",
+    "type": "connects",
+    "description": "ElevenLabs is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "hyperframes",
+    "type": "connects",
+    "description": "HyperFrames is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "metricool",
+    "type": "connects",
+    "description": "Metricool is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "chrome",
+    "type": "connects",
+    "description": "Chrome is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "mcp",
+    "target": "whatsapp",
+    "type": "connects",
+    "description": "WhatsApp is connected to the AI agents through MCP.",
+    "strength": 1,
+    "evidence": {
+      "section": "ai",
+      "quote": "connected through MCP to the tools I use for development, release, video and marketing, and project management"
+    }
+  },
+  {
+    "source": "redux",
+    "target": "zustand",
+    "type": "relates-to",
+    "description": "Listed side by side in the skills section.",
+    "strength": 1,
+    "evidence": {
+      "section": "skills",
+      "quote": "Redux · Zustand · Context API"
+    }
+  },
+  {
+    "source": "context-api",
+    "target": "zustand",
+    "type": "relates-to",
+    "description": "Listed side by side in the skills section.",
+    "strength": 1,
+    "evidence": {
+      "section": "skills",
+      "quote": "Redux · Zustand · Context API"
+    }
+  },
+  {
+    "source": "websockets",
+    "target": "rest-apis",
+    "type": "relates-to",
+    "description": "Listed side by side in the skills section.",
+    "strength": 1,
+    "evidence": {
+      "section": "skills",
+      "quote": "REST APIs · WebSockets · Webhooks"
+    }
+  },
+  {
+    "source": "webhooks",
+    "target": "rest-apis",
+    "type": "relates-to",
+    "description": "Listed side by side in the skills section.",
+    "strength": 1,
+    "evidence": {
+      "section": "skills",
+      "quote": "REST APIs · WebSockets · Webhooks"
+    }
+  },
+  {
+    "source": "mqtt",
+    "target": "zigbee",
+    "type": "relates-to",
+    "description": "Listed side by side in the skills section.",
+    "strength": 1,
+    "evidence": {
+      "section": "skills",
+      "quote": "MQTT · Zigbee · WLAN · IR"
+    }
+  },
+  {
+    "source": "mqtt",
+    "target": "infrared",
+    "type": "relates-to",
+    "description": "Listed side by side in the skills section.",
+    "strength": 1,
+    "evidence": {
+      "section": "skills",
+      "quote": "MQTT · Zigbee · WLAN · IR"
+    }
+  },
+  {
+    "source": "clickup",
+    "target": "slack",
+    "type": "relates-to",
+    "description": "Listed side by side in the skills section.",
+    "strength": 1,
+    "evidence": {
+      "section": "skills",
+      "quote": "ClickUp · Slack"
+    }
+  },
+  {
+    "source": "crashlytics",
+    "target": "datadog",
+    "type": "relates-to",
+    "description": "Listed side by side in the skills section.",
+    "strength": 1,
+    "evidence": {
+      "section": "skills",
+      "quote": "Crashlytics · Datadog"
+    }
+  },
+  {
+    "source": "react-navigation",
+    "target": "react-native",
+    "type": "relates-to",
+    "description": "Listed with React Native in the skills section.",
+    "strength": 1,
+    "evidence": {
+      "section": "skills",
+      "quote": "Mobile: React Native & native React Native TypeScript JavaScript New Architecture · TurboModules React Navigation"
+    }
+  },
+  {
+    "source": "daikin-role",
+    "target": "go-daikin",
+    "type": "milestone",
+    "description": "Go Daikin was built and maintained in this role.",
+    "strength": 2,
+    "evidence": {
+      "section": "experience",
+      "quote": "Built and maintained the Go Daikin and MY Acson React Native IoT apps in production"
+    }
+  },
+  {
+    "source": "daikin-role",
+    "target": "my-acson",
+    "type": "milestone",
+    "description": "MY Acson was built and maintained in this role.",
+    "strength": 2,
+    "evidence": {
+      "section": "experience",
+      "quote": "Built and maintained the Go Daikin and MY Acson React Native IoT apps in production"
+    }
+  },
+  {
+    "source": "daikin-role",
+    "target": "custom-llm",
+    "type": "milestone",
+    "description": "The in-app assistant research was done at Daikin Malaysia.",
+    "strength": 2,
+    "evidence": {
+      "section": "experience",
+      "quote": "Built AI prototypes and internal tooling, including an in-app assistant and AI-assisted code review"
+    }
+  },
+  {
+    "source": "daikin-role",
+    "target": "ai-code-review",
+    "type": "milestone",
+    "description": "The code review proof of concept was built at Daikin Malaysia.",
+    "strength": 2,
+    "evidence": {
+      "section": "experience",
+      "quote": "Built AI prototypes and internal tooling, including an in-app assistant and AI-assisted code review"
+    }
+  },
+  {
+    "source": "daikin-role",
+    "target": "ai-cloud-environment",
+    "type": "milestone",
+    "description": "The AWS environment was set up at Daikin Malaysia.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Cost-safe AI cloud environment Platform setup · Daikin Malaysia"
+    }
+  },
+  {
+    "source": "daikin-role",
+    "target": "monitoring",
+    "type": "milestone",
+    "description": "Monitoring tools were evaluated in this role.",
+    "strength": 2,
+    "evidence": {
+      "section": "experience",
+      "quote": "Evaluated monitoring and observability tools to improve app reliability"
+    }
+  },
+  {
+    "source": "daikin-role",
+    "target": "ci-cd",
+    "type": "milestone",
+    "description": "CI/CD pipelines were maintained in this role.",
+    "strength": 2,
+    "evidence": {
+      "section": "experience",
+      "quote": "Maintained CI/CD pipelines"
+    }
+  },
+  {
+    "source": "daikin-role",
+    "target": "app-releases",
+    "type": "milestone",
+    "description": "Store releases were managed in this role.",
+    "strength": 2,
+    "evidence": {
+      "section": "experience",
+      "quote": "managed releases on the App Store, Google Play and Huawei AppGallery"
+    }
+  },
+  {
+    "source": "daikin-role",
+    "target": "native-android",
+    "type": "milestone",
+    "description": "Native Android code was written where needed.",
+    "strength": 2,
+    "evidence": {
+      "section": "experience",
+      "quote": "worked in native Android and iOS code when platform-specific changes are needed"
+    }
+  },
+  {
+    "source": "daikin-role",
+    "target": "native-ios",
+    "type": "milestone",
+    "description": "Native iOS code was written where needed.",
+    "strength": 2,
+    "evidence": {
+      "section": "experience",
+      "quote": "worked in native Android and iOS code when platform-specific changes are needed"
+    }
+  },
+  {
+    "source": "newrll-internship",
+    "target": "firebase",
+    "type": "milestone",
+    "description": "Features were shipped with Firebase backends.",
+    "strength": 2,
+    "evidence": {
+      "section": "experience",
+      "quote": "Shipped cross-platform app features with REST API and Firebase backends"
+    }
+  },
+  {
+    "source": "newrll-internship",
+    "target": "rest-apis",
+    "type": "milestone",
+    "description": "Features were shipped with REST API backends.",
+    "strength": 2,
+    "evidence": {
+      "section": "experience",
+      "quote": "Shipped cross-platform app features with REST API and Firebase backends"
+    }
+  },
+  {
+    "source": "newrll-internship",
+    "target": "figma-to-code",
+    "type": "milestone",
+    "description": "Figma designs were turned into interfaces.",
+    "strength": 2,
+    "evidence": {
+      "section": "experience",
+      "quote": "Contributed to Figma-to-code UI implementation"
+    }
+  },
+  {
+    "source": "newrll-internship",
+    "target": "heroku",
+    "type": "milestone",
+    "description": "Services were deployed on Heroku.",
+    "strength": 2,
+    "evidence": {
+      "section": "experience",
+      "quote": "Deployed services via Heroku"
+    }
+  },
+  {
+    "source": "newrll-internship",
+    "target": "mongodb",
+    "type": "milestone",
+    "description": "MongoDB was integrated.",
+    "strength": 2,
+    "evidence": {
+      "section": "experience",
+      "quote": "integrated MongoDB/MySQL"
+    }
+  },
+  {
+    "source": "newrll-internship",
+    "target": "mysql",
+    "type": "milestone",
+    "description": "MySQL was integrated.",
+    "strength": 2,
+    "evidence": {
+      "section": "experience",
+      "quote": "integrated MongoDB/MySQL"
+    }
+  },
+  {
+    "source": "newrll-internship",
+    "target": "postman",
+    "type": "milestone",
+    "description": "APIs were tested with Postman.",
+    "strength": 2,
+    "evidence": {
+      "section": "experience",
+      "quote": "Tested and debugged APIs with Postman and Apidog"
+    }
+  },
+  {
+    "source": "newrll-internship",
+    "target": "apidog",
+    "type": "milestone",
+    "description": "APIs were tested with Apidog.",
+    "strength": 2,
+    "evidence": {
+      "section": "experience",
+      "quote": "Tested and debugged APIs with Postman and Apidog"
+    }
+  },
+  {
+    "source": "newrll-internship",
+    "target": "python",
+    "type": "milestone",
+    "description": "Python scripts automated internal workflows.",
+    "strength": 2,
+    "evidence": {
+      "section": "experience",
+      "quote": "wrote Python scripts to automate internal workflows"
+    }
+  },
+  {
+    "source": "cert-javascript",
+    "target": "javascript",
+    "type": "milestone",
+    "description": "The certificate covers JavaScript.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "JavaScript Complete Grandmaster Course"
+    }
+  },
+  {
+    "source": "badge-ai-studio",
+    "target": "google-ai-studio",
+    "type": "milestone",
+    "description": "The badge covers Google AI Studio.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Develop AI-Powered Prototypes in Google AI Studio"
+    }
+  },
+  {
+    "source": "badge-llm",
+    "target": "llms",
+    "type": "milestone",
+    "description": "The badge covers large language models.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Introduction to Large Language Models"
+    }
+  },
+  {
+    "source": "badge-genai",
+    "target": "generative-ai",
+    "type": "milestone",
+    "description": "The badge covers generative AI.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "Introduction to Generative AI"
+    }
+  },
+  {
+    "source": "cert-aws-ai",
+    "target": "aws",
+    "type": "milestone",
+    "description": "An AWS certification.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "AWS Certified AI Practitioner Amazon Web Services"
+    }
+  },
+  {
+    "source": "cert-aws-ai",
+    "target": "generative-ai",
+    "type": "milestone",
+    "description": "A certification in AI.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "backed by AWS and Google Cloud AI certifications"
+    }
+  },
+  {
+    "source": "cert-aws-cloud",
+    "target": "aws",
+    "type": "milestone",
+    "description": "An AWS certification.",
+    "strength": 2,
+    "evidence": {
+      "section": "ai",
+      "quote": "AWS Certified Cloud Practitioner Amazon Web Services"
+    }
+  },
+  {
+    "source": "phase-before-ai",
+    "target": "native-android",
+    "type": "milestone",
+    "description": "Native Android was learned by hand.",
+    "strength": 2,
+    "evidence": {
+      "section": "journey",
+      "quote": "I learned native Android, iOS and large codebases the long way"
+    }
+  },
+  {
+    "source": "phase-before-ai",
+    "target": "native-ios",
+    "type": "milestone",
+    "description": "iOS was learned by hand.",
+    "strength": 2,
+    "evidence": {
+      "section": "journey",
+      "quote": "I learned native Android, iOS and large codebases the long way"
+    }
+  },
+  {
+    "source": "phase-before-ai",
+    "target": "code-review",
+    "type": "milestone",
+    "description": "Every review was done by hand.",
+    "strength": 2,
+    "evidence": {
+      "section": "journey",
+      "quote": "Every feature, code review and milestone update went through my own hands"
+    }
+  },
+  {
+    "source": "phase-now",
+    "target": "agentic-development",
+    "type": "milestone",
+    "description": "Agents write much of the code, under review.",
+    "strength": 2,
+    "evidence": {
+      "section": "journey",
+      "quote": "AI agents write much of the code, fast"
+    }
+  },
+  {
+    "source": "phase-now",
+    "target": "a2a",
+    "type": "milestone",
+    "description": "Agents hand work to each other.",
+    "strength": 2,
+    "evidence": {
+      "section": "journey",
+      "quote": "hand work to each other agent to agent (A2A)"
+    }
+  },
+  {
+    "source": "phase-now",
+    "target": "testing",
+    "type": "milestone",
+    "description": "Test cases and testing stay with the engineer.",
+    "strength": 2,
+    "evidence": {
+      "section": "journey",
+      "quote": "own the test cases and testing"
+    }
+  },
+  {
+    "source": "phase-now",
+    "target": "code-review",
+    "type": "milestone",
+    "description": "Agent work is reviewed, observed and monitored.",
+    "strength": 2,
+    "evidence": {
+      "section": "journey",
+      "quote": "I review, observe and monitor their work"
+    }
+  },
+  {
+    "source": "phase-next",
+    "target": "ai-agents",
+    "type": "milestone",
+    "description": "The goal is agents shipping reliable software end to end.",
+    "strength": 2,
+    "evidence": {
+      "section": "journey",
+      "quote": "let AI agents ship reliable software end to end"
+    }
+  },
+  {
+    "source": "phase-next",
+    "target": "a2a",
+    "type": "milestone",
+    "description": "A2A hand-offs are part of the plan.",
+    "strength": 2,
+    "evidence": {
+      "section": "journey",
+      "quote": "A2A hand-offs, guardrails and tooling"
+    }
+  },
+  {
+    "source": "phase-next",
+    "target": "ai-guardrails",
+    "type": "milestone",
+    "description": "Guardrails are part of the plan.",
+    "strength": 2,
+    "evidence": {
+      "section": "journey",
+      "quote": "A2A hand-offs, guardrails and tooling"
+    }
+  },
+  {
+    "source": "phase-before-ai",
+    "target": "phase-now",
+    "type": "leads-to",
+    "description": "The website presents this as the next stage.",
+    "strength": 2,
+    "evidence": {
+      "section": "journey",
+      "quote": "Now Directing and auditing AI agents"
+    }
+  },
+  {
+    "source": "phase-now",
+    "target": "phase-next",
+    "type": "leads-to",
+    "description": "The website presents this as the roadmap.",
+    "strength": 2,
+    "evidence": {
+      "section": "journey",
+      "quote": "Next · my roadmap Agent-driven development"
+    }
+  }
+]

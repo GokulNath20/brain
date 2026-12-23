@@ -1,0 +1,6 @@
+Browser game · Play in one click
+Neon Snake
+A small arcade game I built for the web. Eat the glowing orbs, grow longer and see how long you survive, then try to beat your best score.
+↑ ↓ ← → or WASD to steer
+Space to pause
+Play Neon Snake (link: /neon-snake-game)

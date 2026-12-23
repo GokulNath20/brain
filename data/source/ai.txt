@@ -1,0 +1,111 @@
+05 AI
+AI skills & experience
+Hands-on work with language models across research, internal tooling and my own product — backed by AWS and Google Cloud AI certifications and a daily agentic development workflow.
+AWS Certified AI Practitioner Amazon Web Services · AIF-C01 View credential (link: https://www.credly.com/badges/07a7bd01-d40a-4a4f-82dd-fbb48dc766fb)
+AWS Certified Cloud Practitioner Amazon Web Services · CLF-C02 View credential (link: https://www.credly.com/badges/6e5fccea-5564-438a-a0f9-42da1413a459/public_url)
+Develop AI-Powered Prototypes in Google AI Studio Google Cloud Skills Boost · Dec 2026 View credential (link: https://www.credly.com/badges/cecb7b3f-7088-4343-bf8c-68cf164c29fa/public_url)
+Introduction to Large Language Models Google Cloud Skills Boost · Dec 2026 View credential (link: https://www.skills.google/public_profiles/f2a75e22-8226-4d9d-a624-194be1ef11f6/badges/30318244)
+Introduction to Generative AI Google Cloud Skills Boost · Dec 2026 View credential (link: https://www.skills.google/public_profiles/f2a75e22-8226-4d9d-a624-194be1ef11f6/badges/30317826)
+JavaScript Complete Grandmaster Course Course certificate · Jul 2026 View credential (link: https://www.udemy.com/certificate/UC-43ed8061-bae5-427a-bd91-368505d6a498/)
+Agentic development workflow
+Daily practice · Work & personal projects
+Run AI coding agents such as Claude Code and GitHub Copilot every day to write, refactor, debug and review code
+Connect AI agents to my real tools through MCP (Model Context Protocol) servers, so they work with live context such as repositories instead of copy-pasted snippets
+Coordinate agents agent to agent (A2A): one plans, others build, test and review, and I approve what ships
+Review and test everything the agents write before it ships, so the speed-up never costs quality
+Custom LLM for an in-app assistant
+R&D · Daikin Malaysia
+Fine-tuned a custom language model for an in-app assistant
+Explored both on-device and cloud inference on AWS to balance quality and cost
+AI code review proof of concept
+Internal tooling · Daikin Malaysia
+Automated pull-request reviews using Claude on Amazon Bedrock
+Review guidance tailored to each repository’s conventions
+Cost-safe AI cloud environment
+Platform setup · Daikin Malaysia
+Helped set up a dedicated AWS environment for AI development
+Added budget alerts and automatic safeguards to keep costs under control
+Fintellium AI money assistant
+Personal product
+AI-powered assistant that answers questions using the user’s own data
+Drafts budgets and goals for the user to confirm, with an offline fallback
+AI toolkit
+Amazon Bedrock
+LLM APIs · Claude
+PyTorch · LoRA fine-tuning
+On-device inference (ExecuTorch)
+RAG
+Prompt engineering
+AWS Lambda · EventBridge
+Supabase Edge Functions
+AI agents · multi-agent orchestration
+A2A (Agent2Agent) protocol
+Claude Code · Claude Duet · Cursor · GitHub Copilot
+MCP (Model Context Protocol)
+My AI agent stack
+The AI agents I work with, connected through MCP to the tools I use for development, release, video and marketing, and project management, and to each other through A2A.
+AI agents
+Claude Code Agentic coding in the terminal
+Claude Cloud agents & connectors across my apps
+Claude Duet Personal AI agent for my tasks, mail & calendar
+GitHub Copilot Coding agent with its own connectors
+Cursor × Grok Previously: Cursor’s Grok coding model
+MCP + A2A Model Context Protocol · Agent2Agent
+MCP servers & connectors
+Code & design
+GitHub
+Figma
+Xcode
+Android Studio
+Expo
+Postman
+Docker
+npm
+Cloud, backend & payments
+Supabase
+Firebase
+MongoDB Atlas
+Vercel
+Railway
+Cloudflare
+Azure MCP
+Stripe
+RevenueCat
+Release & monitoring
+App Store Connect
+Google Play Console
+Huawei AppGallery
+Fastlane
+Sentry
+Datadog
+Testing & CI/CD
+Playwright
+GitHub Actions
+Bitrise
+Azure DevOps
+Docs & AI models
+Context7 docs
+Microsoft Learn
+Hugging Face
+Projects & collaboration
+Jira
+Confluence
+Linear
+ClickUp
+Notion
+Obsidian
+Microsoft 365
+Google Workspace
+Gmail
+Google Calendar
+Google Drive
+Google Docs
+Google Sheets
+Google Slides
+Video & marketing
+ElevenLabs
+HyperFrames
+Metricool
+Browser & messaging automation
+Chrome
+WhatsApp

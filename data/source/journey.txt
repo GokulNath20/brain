@@ -1,0 +1,36 @@
+02 My journey
+How AI changed the way I work
+I learned to build apps the long way, one line, one review and one late-night bug at a time. Then AI agents arrived, and it’s the biggest, most exciting shift I’ve lived through as a developer. Here’s what that feels like.
+“It works on my machine” → “It works on my agent’s machine” Writing the CLAUDE.md took longer than the feature itself AI tests all green ✅ … because it mocked the thing it was testing Me: “Make it pop.” AI: adds three gradients and a confetti animation Pointed out the AI’s bug. AI: “You’re absolutely right!” (writes a new one) My most-used shortcut used to be Ctrl+C / Ctrl+V. Now it’s “Approve” “It works on my machine” → “It works on my agent’s machine” Writing the CLAUDE.md took longer than the feature itself AI tests all green ✅ … because it mocked the thing it was testing Me: “Make it pop.” AI: adds three gradients and a confetti animation Pointed out the AI’s bug. AI: “You’re absolutely right!” (writes a new one) My most-used shortcut used to be Ctrl+C / Ctrl+V. Now it’s “Approve”
+Before AI
+Writing every line by hand
+I learned native Android, iOS and large codebases the long way. Every feature, code review and milestone update went through my own hands.
+Where my time goes
+Typing code 60%
+Googling errors 25%
+Manual reviews & milestone tracking 15%
+A typical Tuesday Me Why is the build failing?
+Stack Overflow Marked as duplicate of a 2014 question that doesn’t answer it.
+Me, 3 hours later It was a missing comma.
+Now
+Directing and auditing AI agents
+AI agents write much of the code, fast, and hand work to each other agent to agent (A2A). I review, observe and monitor their work, integrate the services, write the skills, markdown and docs they work from, and own the test cases and testing.
+Where my time goes
+Reviewing & auditing agent work 35%
+Skills, docs & markdown 25%
+Testing & test cases 25%
+Typing code myself 15%
+A typical Tuesday, 2026 Me Fix this one bug, please.
+AI agent Done! I also refactored 14 files and renamed your variables. 🚀
+Me …and that’s how reviewing became my main job.
+Next · my roadmap
+Agent-driven development
+Building the agent workflows, A2A hand-offs, guardrails and tooling that let AI agents ship reliable software end to end, with me as the engineer accountable for quality.
+Where my time goes
+Designing agent workflows 35%
+Reviewing & approving 30%
+Quality, tests & guardrails 25%
+Coffee ☕ 10%
+Stand-up, the near future Yesterday My agents opened 5 pull requests.
+Today Reviewing them, and tightening the tests they missed.
+Blockers An agent is waiting for my approval. 😅

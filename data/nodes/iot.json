@@ -1,0 +1,164 @@
+[
+  {
+    "id": "ble",
+    "name": "Bluetooth Low Energy",
+    "type": "technology",
+    "kind": "Protocol",
+    "cluster": "iot",
+    "importance": 0.6,
+    "description": "Pairs and controls air conditioners in the Daikin apps.",
+    "evidence": {
+      "section": "skills",
+      "quote": "BLE device pairing & onboarding"
+    }
+  },
+  {
+    "id": "wifi-connectivity",
+    "name": "Wi-Fi connectivity",
+    "type": "technology",
+    "kind": "Protocol",
+    "cluster": "iot",
+    "importance": 0.45,
+    "description": "Connects air conditioners to the apps alongside Bluetooth.",
+    "evidence": {
+      "section": "go-daikin",
+      "quote": "Built Bluetooth and Wi-Fi connectivity for pairing and controlling air conditioners"
+    }
+  },
+  {
+    "id": "mqtt",
+    "name": "MQTT",
+    "type": "technology",
+    "kind": "Protocol",
+    "cluster": "iot",
+    "importance": 0.35,
+    "description": "A lightweight messaging protocol for connected devices.",
+    "evidence": {
+      "section": "skills",
+      "quote": "MQTT · Zigbee · WLAN · IR"
+    }
+  },
+  {
+    "id": "zigbee",
+    "name": "Zigbee",
+    "type": "technology",
+    "kind": "Protocol",
+    "cluster": "iot",
+    "importance": 0.25,
+    "description": "A low-power wireless protocol for smart devices.",
+    "evidence": {
+      "section": "skills",
+      "quote": "MQTT · Zigbee · WLAN · IR"
+    }
+  },
+  {
+    "id": "infrared",
+    "name": "Infrared",
+    "type": "technology",
+    "kind": "Protocol",
+    "cluster": "iot",
+    "importance": 0.2,
+    "description": "Remote-control signalling, listed with the device protocols.",
+    "evidence": {
+      "section": "skills",
+      "quote": "MQTT · Zigbee · WLAN · IR"
+    }
+  },
+  {
+    "id": "device-pairing",
+    "name": "Device pairing & onboarding",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "iot",
+    "importance": 0.45,
+    "description": "Getting a new device connected and ready to use.",
+    "evidence": {
+      "section": "skills",
+      "quote": "BLE device pairing & onboarding"
+    }
+  },
+  {
+    "id": "remote-control",
+    "name": "Remote control & scheduling",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "iot",
+    "importance": 0.4,
+    "description": "Controlling devices from the phone, now or on a schedule.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Remote control & scheduling"
+    }
+  },
+  {
+    "id": "group-control",
+    "name": "Multi-device control",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "iot",
+    "importance": 0.3,
+    "description": "Controlling several devices together.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Multi-device / group control"
+    }
+  },
+  {
+    "id": "geofencing",
+    "name": "Geofencing",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "iot",
+    "importance": 0.45,
+    "description": "Location-based behaviour in both Daikin apps.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Geofencing"
+    }
+  },
+  {
+    "id": "ieq",
+    "name": "Indoor environmental quality",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "iot",
+    "importance": 0.45,
+    "description": "Indoor environment monitoring, delivered in both Daikin apps.",
+    "evidence": {
+      "section": "skills",
+      "quote": "IEQ (indoor environmental quality)"
+    }
+  },
+  {
+    "id": "secure-sign-in",
+    "name": "SSO / JWT authentication",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "iot",
+    "importance": 0.5,
+    "description": "Secure sign-in, delivered in both Daikin apps.",
+    "evidence": {
+      "section": "skills",
+      "quote": "SSO / JWT authentication"
+    }
+  },
+  {
+    "id": "ottai-cgm",
+    "name": "Ottai CGM",
+    "type": "tool",
+    "kind": "Device app",
+    "cluster": "iot",
+    "importance": 0.35,
+    "description": "The continuous glucose monitor app that supplies the dashboard readings.",
+    "evidence": {
+      "section": "glucose-dashboard",
+      "quote": "Readings from the Ottai CGM app flow into a self-hosted Nightscout server"
+    },
+    "urls": [
+      {
+        "label": "Ottai",
+        "url": "https://ottai.com"
+      }
+    ]
+  }
+]

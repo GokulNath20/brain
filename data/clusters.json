@@ -1,0 +1,56 @@
+[
+  {
+    "id": "mobile",
+    "name": "Mobile Development",
+    "color": "#22d3ee",
+    "description": "React Native apps, plus native Android and iOS when a feature needs it."
+  },
+  {
+    "id": "ai",
+    "name": "AI & Agents",
+    "color": "#a78bfa",
+    "description": "Language models, AI agents and the protocols that connect them."
+  },
+  {
+    "id": "cloud",
+    "name": "Cloud & Backend",
+    "color": "#4f8cff",
+    "description": "Cloud platforms, databases, APIs and hosting."
+  },
+  {
+    "id": "web",
+    "name": "Web, UI & 3D",
+    "color": "#34d399",
+    "description": "Interfaces, design systems and 3D worlds in the browser."
+  },
+  {
+    "id": "devops",
+    "name": "DevOps & Quality",
+    "color": "#fb923c",
+    "description": "Releasing, testing and watching over software in production."
+  },
+  {
+    "id": "iot",
+    "name": "IoT & Devices",
+    "color": "#facc15",
+    "description": "Connecting phones to real devices."
+  },
+  {
+    "id": "workflow",
+    "name": "Workflow Tools",
+    "color": "#94a3b8",
+    "description": "Planning, documents, messaging and media tools connected to the AI agents."
+  },
+  {
+    "id": "projects",
+    "name": "Projects",
+    "color": "#f472b6",
+    "description": "Apps, games, libraries and research, each wired to what it uses."
+  },
+  {
+    "id": "journey",
+    "name": "Journey",
+    "color": "#fde9c8",
+    "description": "Education, work, credentials and the shift to working with AI agents."
+  }
+]

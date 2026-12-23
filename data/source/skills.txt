@@ -1,0 +1,52 @@
+04 Skills
+What I build with
+From native modules and polished UI to backend services and store releases — the stack I've used across production apps at Daikin, independent projects and my own products. AI skills have their own section below.
+Mobile: React Native & native
+React Native
+TypeScript
+JavaScript
+New Architecture · TurboModules
+React Navigation
+Redux · Zustand · Context API
+Reanimated & Gestures
+Native Android (Java, Kotlin, Android SDK)
+iOS (Swift, Objective-C)
+Frontend & UI
+React
+Figma-to-code
+Design systems & custom components
+Offline-first data (MMKV)
+App translation / i18n
+Charts & data visualisation
+Backend & cloud
+Firebase (Auth, Firestore, RTDB, FCM, Cloud Functions, Remote Config)
+Supabase (Postgres, RLS, Auth, Edge Functions)
+Node.js
+AWS Lambda · API Gateway · S3
+Amazon Cognito · IAM · CloudWatch
+REST APIs · WebSockets · Webhooks
+MongoDB · MySQL
+Payment gateways (HitPay)
+Huawei Mobile Services (HMS)
+IoT & device features
+SSO / JWT authentication
+IEQ (indoor environmental quality)
+BLE device pairing & onboarding
+Remote control & scheduling
+MQTT · Zigbee · WLAN · IR
+Geofencing
+Push notifications (FCM / HMS)
+Deep linking
+Multi-device / group control
+Ship & maintain
+App Store, Play Store & AppGallery releases
+GitHub Actions
+Bitrise CI/CD
+Firebase App Distribution
+Feature flags & staged rollouts
+React Native version upgrades
+Sentry (error monitoring, performance, logs)
+Crashlytics · Datadog
+Jest · Maestro · on-device debugging
+Git & code review
+ClickUp · Slack

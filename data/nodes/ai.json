@@ -1,0 +1,288 @@
+[
+  {
+    "id": "ai-agents",
+    "name": "AI agents",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "ai",
+    "importance": 0.9,
+    "description": "Several agents working together: one plans, others build, test and review.",
+    "evidence": {
+      "section": "ai",
+      "quote": "AI agents · multi-agent orchestration"
+    }
+  },
+  {
+    "id": "agentic-development",
+    "name": "Agentic development",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "ai",
+    "importance": 0.85,
+    "description": "A daily practice: AI agents write and refactor, and every change is reviewed and tested before it ships.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Agentic development workflow"
+    }
+  },
+  {
+    "id": "mcp",
+    "name": "Model Context Protocol",
+    "type": "technology",
+    "kind": "Protocol",
+    "cluster": "ai",
+    "importance": 0.8,
+    "description": "Connects the AI agents to real tools and live context.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Connect AI agents to my real tools through MCP (Model Context Protocol) servers"
+    }
+  },
+  {
+    "id": "a2a",
+    "name": "Agent2Agent protocol",
+    "type": "technology",
+    "kind": "Protocol",
+    "cluster": "ai",
+    "importance": 0.55,
+    "description": "Lets agents hand work to each other.",
+    "evidence": {
+      "section": "ai",
+      "quote": "A2A (Agent2Agent) protocol"
+    }
+  },
+  {
+    "id": "claude-code",
+    "name": "Claude Code",
+    "type": "tool",
+    "kind": "AI agent",
+    "cluster": "ai",
+    "importance": 0.6,
+    "description": "Agentic coding in the terminal.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Claude Code Agentic coding in the terminal"
+    }
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "type": "technology",
+    "kind": "Language model",
+    "cluster": "ai",
+    "importance": 0.6,
+    "description": "Used through its API, and as cloud agents across apps.",
+    "evidence": {
+      "section": "ai",
+      "quote": "LLM APIs · Claude"
+    }
+  },
+  {
+    "id": "claude-duet",
+    "name": "Claude Duet",
+    "type": "tool",
+    "kind": "AI agent",
+    "cluster": "ai",
+    "importance": 0.3,
+    "description": "A personal AI agent for tasks, mail and calendar.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Claude Duet Personal AI agent for my tasks, mail & calendar"
+    }
+  },
+  {
+    "id": "github-copilot",
+    "name": "GitHub Copilot",
+    "type": "tool",
+    "kind": "AI agent",
+    "cluster": "ai",
+    "importance": 0.5,
+    "description": "A coding agent with its own connectors.",
+    "evidence": {
+      "section": "ai",
+      "quote": "GitHub Copilot Coding agent with its own connectors"
+    }
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor × Grok",
+    "type": "tool",
+    "kind": "AI agent",
+    "cluster": "ai",
+    "importance": 0.3,
+    "description": "Used previously, with the Grok coding model.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Cursor × Grok Previously: Cursor’s Grok coding model"
+    }
+  },
+  {
+    "id": "bedrock",
+    "name": "Amazon Bedrock",
+    "type": "technology",
+    "kind": "Service",
+    "cluster": "ai",
+    "importance": 0.55,
+    "description": "Runs Claude for the automated code review.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Amazon Bedrock"
+    }
+  },
+  {
+    "id": "llms",
+    "name": "Large language models",
+    "type": "concept",
+    "kind": "Concept",
+    "cluster": "ai",
+    "importance": 0.55,
+    "description": "Hands-on work across research, internal tooling and a personal product.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Hands-on work with language models across research, internal tooling and my own product"
+    }
+  },
+  {
+    "id": "fine-tuning",
+    "name": "LoRA fine-tuning",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "ai",
+    "importance": 0.45,
+    "description": "Adapting a language model to a specific job.",
+    "evidence": {
+      "section": "ai",
+      "quote": "PyTorch · LoRA fine-tuning"
+    }
+  },
+  {
+    "id": "pytorch",
+    "name": "PyTorch",
+    "type": "technology",
+    "kind": "Framework",
+    "cluster": "ai",
+    "importance": 0.4,
+    "description": "The machine learning framework in the AI toolkit.",
+    "evidence": {
+      "section": "ai",
+      "quote": "PyTorch · LoRA fine-tuning"
+    }
+  },
+  {
+    "id": "on-device-inference",
+    "name": "On-device inference",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "ai",
+    "importance": 0.45,
+    "description": "Running models on the phone instead of in the cloud.",
+    "evidence": {
+      "section": "ai",
+      "quote": "On-device inference (ExecuTorch)"
+    }
+  },
+  {
+    "id": "executorch",
+    "name": "ExecuTorch",
+    "type": "technology",
+    "kind": "Library",
+    "cluster": "ai",
+    "importance": 0.3,
+    "description": "The runtime for on-device models.",
+    "evidence": {
+      "section": "ai",
+      "quote": "On-device inference (ExecuTorch)"
+    }
+  },
+  {
+    "id": "rag",
+    "name": "Retrieval-augmented generation",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "ai",
+    "importance": 0.4,
+    "description": "Letting a model answer from supplied information.",
+    "evidence": {
+      "section": "ai",
+      "quote": "RAG"
+    }
+  },
+  {
+    "id": "prompt-engineering",
+    "name": "Prompt engineering",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "ai",
+    "importance": 0.4,
+    "description": "Writing instructions that get reliable results from models.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Prompt engineering"
+    }
+  },
+  {
+    "id": "generative-ai",
+    "name": "Generative AI",
+    "type": "concept",
+    "kind": "Concept",
+    "cluster": "ai",
+    "importance": 0.4,
+    "description": "A learning area, with Google Cloud Skills Boost badges.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Introduction to Generative AI"
+    }
+  },
+  {
+    "id": "google-ai-studio",
+    "name": "Google AI Studio",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "ai",
+    "importance": 0.3,
+    "description": "Prototyping tool covered by a skill badge.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Develop AI-Powered Prototypes in Google AI Studio"
+    }
+  },
+  {
+    "id": "hugging-face",
+    "name": "Hugging Face",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "ai",
+    "importance": 0.3,
+    "description": "Model hub, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Microsoft Learn Hugging Face"
+    }
+  },
+  {
+    "id": "context7",
+    "name": "Context7 docs",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "ai",
+    "importance": 0.25,
+    "description": "Up-to-date library docs for the AI agents, through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Context7 docs Microsoft Learn"
+    }
+  },
+  {
+    "id": "ai-guardrails",
+    "name": "Guardrails & cost control",
+    "type": "concept",
+    "kind": "Concept",
+    "cluster": "ai",
+    "importance": 0.35,
+    "description": "Limits that keep AI work safe and affordable.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Added budget alerts and automatic safeguards to keep costs under control"
+    }
+  }
+]

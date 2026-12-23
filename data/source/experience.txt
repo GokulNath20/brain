@@ -1,0 +1,25 @@
+06 Journey
+Experience & education
+Mobile Application Developer
+Daikin Malaysia Sdn Bhd · Sungai Buloh
+Jun 2023 – Dec 2026 Full-time
+Built and maintained the Go Daikin and MY Acson React Native IoT apps in production.
+Developed and maintained features end to end, including secure sign-in, Bluetooth and Wi-Fi device connectivity, multi-language support, geofencing and push notifications
+Kept both apps current through React Native platform upgrades, maintaining stable builds across iOS, Android and Huawei devices
+Integrated AWS and Firebase backend services, and worked in native Android and iOS code when platform-specific changes are needed
+Built AI prototypes and internal tooling, including an in-app assistant and AI-assisted code review
+Evaluated monitoring and observability tools to improve app reliability
+Maintained CI/CD pipelines and managed releases on the App Store, Google Play and Huawei AppGallery
+Worked closely with backend, QA, product and hardware teams to resolve production issues
+Frontend Developer (Internship)
+Newrll Sdn Bhd · Kuala Lumpur
+Oct 2022 – Apr 2023 Internship
+Cross-platform client-side development for mobile, web, and desktop interfaces.
+Shipped cross-platform app features with REST API and Firebase backends
+Contributed to Figma-to-code UI implementation
+Deployed services via Heroku and integrated MongoDB/MySQL
+Tested and debugged APIs with Postman and Apidog, and wrote Python scripts to automate internal workflows
+Bachelor of Science with Honours (Software Engineering)
+Universiti Utara Malaysia (UUM) · Kedah
+2019 – 2023 Education
+Graduated with honours · CGPA 3.62

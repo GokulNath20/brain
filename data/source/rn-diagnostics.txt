@@ -1,0 +1,17 @@
+react-native-diagnostics
+Open-source library · Published on npm
+TurboModule · Kotlin & Objective-C++
+Lightweight native diagnostics for React Native apps, built as a typed TurboModule for the New Architecture. A drop-in overlay shows live performance and device metrics while you develop and test.
+What it does
+Drop-in overlay showing FPS, CPU, memory and other device metrics in real time
+Native implementations for iOS and Android, plus React hooks for custom dashboards or analytics
+Typed API with zero runtime dependencies, compatible with Expo development builds
+$ npm install react-native-diagnostics React Native
+TypeScript
+Kotlin
+Objective-C++
+TurboModules
+npm
+Jest
+View on npm (link: https://www.npmjs.com/package/react-native-diagnostics) View on GitHub (link: https://github.com/GokulNath20/react-native-diagnostics)
+03.3 Other apps I built

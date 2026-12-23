@@ -1,0 +1,366 @@
+[
+  {
+    "id": "react-native",
+    "name": "React Native",
+    "type": "technology",
+    "kind": "Framework",
+    "cluster": "mobile",
+    "importance": 1,
+    "description": "The core of the stack: production apps for Android and iOS, built and kept current through platform upgrades.",
+    "evidence": {
+      "section": "about",
+      "quote": "React Native Production apps for Android & iOS, New Architecture"
+    }
+  },
+  {
+    "id": "typescript",
+    "name": "TypeScript",
+    "type": "technology",
+    "kind": "Language",
+    "cluster": "mobile",
+    "importance": 0.9,
+    "description": "The language behind the production mobile apps, the open-source library and the racing game.",
+    "evidence": {
+      "section": "about",
+      "quote": "production mobile apps for Android and iOS in TypeScript"
+    }
+  },
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "type": "technology",
+    "kind": "Language",
+    "cluster": "mobile",
+    "importance": 0.6,
+    "description": "Used alongside TypeScript, backed by a completed course certificate.",
+    "evidence": {
+      "section": "skills",
+      "quote": "JavaScript"
+    }
+  },
+  {
+    "id": "new-architecture",
+    "name": "New Architecture",
+    "type": "concept",
+    "kind": "Architecture",
+    "cluster": "mobile",
+    "importance": 0.5,
+    "description": "React Native's newer native layer. The diagnostics library is built for it.",
+    "evidence": {
+      "section": "skills",
+      "quote": "New Architecture · TurboModules"
+    }
+  },
+  {
+    "id": "turbomodules",
+    "name": "TurboModules",
+    "type": "technology",
+    "kind": "Library",
+    "cluster": "mobile",
+    "importance": 0.5,
+    "description": "Typed native modules for React Native, used to build react-native-diagnostics.",
+    "evidence": {
+      "section": "rn-diagnostics",
+      "quote": "built as a typed TurboModule for the New Architecture"
+    }
+  },
+  {
+    "id": "react-navigation",
+    "name": "React Navigation",
+    "type": "technology",
+    "kind": "Library",
+    "cluster": "mobile",
+    "importance": 0.3,
+    "description": "Screen navigation for React Native apps.",
+    "evidence": {
+      "section": "skills",
+      "quote": "React Navigation"
+    }
+  },
+  {
+    "id": "redux",
+    "name": "Redux",
+    "type": "technology",
+    "kind": "Library",
+    "cluster": "mobile",
+    "importance": 0.35,
+    "description": "One of three state management approaches in the toolkit.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Redux · Zustand · Context API"
+    }
+  },
+  {
+    "id": "zustand",
+    "name": "Zustand",
+    "type": "technology",
+    "kind": "Library",
+    "cluster": "mobile",
+    "importance": 0.45,
+    "description": "Lightweight state management, used in Fintellium and Mobile Maths.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Redux · Zustand · Context API"
+    }
+  },
+  {
+    "id": "context-api",
+    "name": "Context API",
+    "type": "technology",
+    "kind": "Library",
+    "cluster": "mobile",
+    "importance": 0.25,
+    "description": "React's built-in way to share state.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Redux · Zustand · Context API"
+    }
+  },
+  {
+    "id": "reanimated",
+    "name": "Reanimated & Gestures",
+    "type": "technology",
+    "kind": "Library",
+    "cluster": "mobile",
+    "importance": 0.35,
+    "description": "Animation and gesture handling in React Native.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Reanimated & Gestures"
+    }
+  },
+  {
+    "id": "native-android",
+    "name": "Native Android",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "mobile",
+    "importance": 0.7,
+    "description": "Platform-side Android work for when a feature needs it.",
+    "evidence": {
+      "section": "about",
+      "quote": "I go into native Android (Java, Kotlin) and iOS (Swift, Objective-C)"
+    }
+  },
+  {
+    "id": "native-ios",
+    "name": "Native iOS",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "mobile",
+    "importance": 0.7,
+    "description": "Platform-side iOS work for when a feature needs it.",
+    "evidence": {
+      "section": "about",
+      "quote": "I go into native Android (Java, Kotlin) and iOS (Swift, Objective-C)"
+    }
+  },
+  {
+    "id": "java",
+    "name": "Java",
+    "type": "technology",
+    "kind": "Language",
+    "cluster": "mobile",
+    "importance": 0.35,
+    "description": "Used for native Android work.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Native Android (Java, Kotlin, Android SDK)"
+    }
+  },
+  {
+    "id": "kotlin",
+    "name": "Kotlin",
+    "type": "technology",
+    "kind": "Language",
+    "cluster": "mobile",
+    "importance": 0.45,
+    "description": "Used for native Android work, including the diagnostics library.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Native Android (Java, Kotlin, Android SDK)"
+    }
+  },
+  {
+    "id": "android-sdk",
+    "name": "Android SDK",
+    "type": "technology",
+    "kind": "Platform",
+    "cluster": "mobile",
+    "importance": 0.35,
+    "description": "The platform APIs behind native Android features.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Native Android (Java, Kotlin, Android SDK)"
+    }
+  },
+  {
+    "id": "swift",
+    "name": "Swift",
+    "type": "technology",
+    "kind": "Language",
+    "cluster": "mobile",
+    "importance": 0.4,
+    "description": "Used for native iOS work.",
+    "evidence": {
+      "section": "skills",
+      "quote": "iOS (Swift, Objective-C)"
+    }
+  },
+  {
+    "id": "objective-c",
+    "name": "Objective-C",
+    "type": "technology",
+    "kind": "Language",
+    "cluster": "mobile",
+    "importance": 0.35,
+    "description": "Used for native iOS work.",
+    "evidence": {
+      "section": "skills",
+      "quote": "iOS (Swift, Objective-C)"
+    }
+  },
+  {
+    "id": "objective-cpp",
+    "name": "Objective-C++",
+    "type": "technology",
+    "kind": "Language",
+    "cluster": "mobile",
+    "importance": 0.3,
+    "description": "The iOS side of react-native-diagnostics.",
+    "evidence": {
+      "section": "rn-diagnostics",
+      "quote": "TurboModule · Kotlin & Objective-C++"
+    }
+  },
+  {
+    "id": "offline-first",
+    "name": "Offline-first data",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "mobile",
+    "importance": 0.5,
+    "description": "Apps that keep working without a connection, then sync.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Offline-first data (MMKV)"
+    }
+  },
+  {
+    "id": "mmkv",
+    "name": "MMKV",
+    "type": "technology",
+    "kind": "Library",
+    "cluster": "mobile",
+    "importance": 0.35,
+    "description": "Fast on-device storage behind the offline-first data layer.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Offline-first data (MMKV)"
+    }
+  },
+  {
+    "id": "i18n",
+    "name": "App translation / i18n",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "mobile",
+    "importance": 0.5,
+    "description": "Multi-language support, from the Daikin apps to 24 languages in Fintellium.",
+    "evidence": {
+      "section": "skills",
+      "quote": "App translation / i18n"
+    }
+  },
+  {
+    "id": "push-notifications",
+    "name": "Push notifications",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "mobile",
+    "importance": 0.5,
+    "description": "Delivered through Firebase Cloud Messaging and Huawei Mobile Services.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Push notifications (FCM / HMS)"
+    }
+  },
+  {
+    "id": "hms",
+    "name": "Huawei Mobile Services",
+    "type": "technology",
+    "kind": "Platform",
+    "cluster": "mobile",
+    "importance": 0.4,
+    "description": "Services for Huawei devices, which run without Google services.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Huawei Mobile Services (HMS)"
+    }
+  },
+  {
+    "id": "deep-linking",
+    "name": "Deep linking",
+    "type": "concept",
+    "kind": "Concept",
+    "cluster": "mobile",
+    "importance": 0.25,
+    "description": "Links that open a specific screen inside an app.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Deep linking"
+    }
+  },
+  {
+    "id": "in-app-subscriptions",
+    "name": "In-app subscriptions",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "mobile",
+    "importance": 0.45,
+    "description": "Paid plans inside an app, with local pricing in Fintellium.",
+    "evidence": {
+      "section": "fintellium",
+      "quote": "In-app Pro subscription with local pricing"
+    }
+  },
+  {
+    "id": "expo",
+    "name": "Expo",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "mobile",
+    "importance": 0.3,
+    "description": "Connected to the AI agents through MCP. The diagnostics library supports Expo development builds.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Android Studio Expo Postman"
+    }
+  },
+  {
+    "id": "xcode",
+    "name": "Xcode",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "mobile",
+    "importance": 0.3,
+    "description": "Connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Figma Xcode Android Studio"
+    }
+  },
+  {
+    "id": "android-studio",
+    "name": "Android Studio",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "mobile",
+    "importance": 0.3,
+    "description": "Connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "Xcode Android Studio Expo"
+    }
+  }
+]

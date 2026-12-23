@@ -1,0 +1,210 @@
+[
+  {
+    "id": "react",
+    "name": "React",
+    "type": "technology",
+    "kind": "Framework",
+    "cluster": "web",
+    "importance": 0.6,
+    "description": "Web interfaces, including the racing game.",
+    "evidence": {
+      "section": "skills",
+      "quote": "React"
+    }
+  },
+  {
+    "id": "threejs",
+    "name": "three.js",
+    "type": "technology",
+    "kind": "Library",
+    "cluster": "web",
+    "importance": 0.65,
+    "description": "The 3D engine behind HAVEN, Kapcai Rush and Ultimate 3D Racing.",
+    "evidence": {
+      "section": "haven",
+      "quote": "three.js"
+    }
+  },
+  {
+    "id": "webgpu",
+    "name": "WebGPU",
+    "type": "technology",
+    "kind": "Graphics API",
+    "cluster": "web",
+    "importance": 0.4,
+    "description": "The modern browser graphics API, used in HAVEN.",
+    "evidence": {
+      "section": "haven",
+      "quote": "WebGPU"
+    }
+  },
+  {
+    "id": "tsl",
+    "name": "TSL shaders",
+    "type": "technology",
+    "kind": "Graphics",
+    "cluster": "web",
+    "importance": 0.35,
+    "description": "three.js's shader language, used in HAVEN.",
+    "evidence": {
+      "section": "haven",
+      "quote": "TSL shaders"
+    }
+  },
+  {
+    "id": "rapier",
+    "name": "Rapier physics",
+    "type": "technology",
+    "kind": "Library",
+    "cluster": "web",
+    "importance": 0.35,
+    "description": "The physics engine in Ultimate 3D Racing.",
+    "evidence": {
+      "section": "ultimate-3d-racing",
+      "quote": "Rapier physics"
+    }
+  },
+  {
+    "id": "custom-physics",
+    "name": "Custom physics",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "web",
+    "importance": 0.35,
+    "description": "Physics written from scratch for HAVEN.",
+    "evidence": {
+      "section": "haven",
+      "quote": "Custom physics"
+    }
+  },
+  {
+    "id": "web-audio",
+    "name": "Web Audio",
+    "type": "technology",
+    "kind": "Browser API",
+    "cluster": "web",
+    "importance": 0.4,
+    "description": "Game sound in the browser, used in all three 3D games.",
+    "evidence": {
+      "section": "haven",
+      "quote": "Web Audio"
+    }
+  },
+  {
+    "id": "vite",
+    "name": "Vite",
+    "type": "technology",
+    "kind": "Build tool",
+    "cluster": "web",
+    "importance": 0.3,
+    "description": "The build tool for HAVEN.",
+    "evidence": {
+      "section": "haven",
+      "quote": "Vite"
+    }
+  },
+  {
+    "id": "blender",
+    "name": "Blender",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "web",
+    "importance": 0.35,
+    "description": "Used to make Kapcai Rush.",
+    "evidence": {
+      "section": "kapcai-rush",
+      "quote": "Blender"
+    }
+  },
+  {
+    "id": "browser-games",
+    "name": "Browser games",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "web",
+    "importance": 0.55,
+    "description": "Four games that run in the browser with nothing to install.",
+    "evidence": {
+      "section": "games-overview",
+      "quote": "They all play right in your browser, with nothing to install"
+    }
+  },
+  {
+    "id": "figma-to-code",
+    "name": "Figma-to-code",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "web",
+    "importance": 0.5,
+    "description": "Turning designs into working interfaces.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Figma-to-code"
+    }
+  },
+  {
+    "id": "figma",
+    "name": "Figma",
+    "type": "tool",
+    "kind": "Tool",
+    "cluster": "web",
+    "importance": 0.35,
+    "description": "Design tool, connected to the AI agents through MCP.",
+    "evidence": {
+      "section": "ai",
+      "quote": "GitHub Figma Xcode"
+    }
+  },
+  {
+    "id": "design-systems",
+    "name": "Design systems",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "web",
+    "importance": 0.45,
+    "description": "Reusable components with a consistent look.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Design systems & custom components"
+    }
+  },
+  {
+    "id": "data-visualisation",
+    "name": "Charts & data visualisation",
+    "type": "skill",
+    "kind": "Skill",
+    "cluster": "web",
+    "importance": 0.45,
+    "description": "Making numbers readable at a glance.",
+    "evidence": {
+      "section": "skills",
+      "quote": "Charts & data visualisation"
+    }
+  },
+  {
+    "id": "dashboards",
+    "name": "Dashboards",
+    "type": "concept",
+    "kind": "Concept",
+    "cluster": "web",
+    "importance": 0.35,
+    "description": "Live views of data, such as the glucose readings.",
+    "evidence": {
+      "section": "glucose-dashboard",
+      "quote": "Dashboard"
+    }
+  },
+  {
+    "id": "pdf-reports",
+    "name": "PDF reports",
+    "type": "concept",
+    "kind": "Concept",
+    "cluster": "web",
+    "importance": 0.3,
+    "description": "Exports that turn app data into a document to share.",
+    "evidence": {
+      "section": "glucose-dashboard",
+      "quote": "Automated PDF report extraction so readings can be reviewed and shared easily"
+    }
+  }
+]
