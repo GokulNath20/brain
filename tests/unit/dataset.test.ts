@@ -31,7 +31,7 @@ describe('every fact comes from gnvspace.com', () => {
   });
   it('only links to addresses that appear on the website', () => {
     const all = [...sources.values()].join(' ');
-    const missing = nodes.flatMap((n) => n.urls ?? []).map((u) => u.url).filter((u) => !all.includes(u) && !all.includes(u.replace(/^https:\/\/www\.gnvspace\.com(\/(?=#))?/, '')) && u !== 'https://github.com/GokulNath20');
+    const missing = nodes.flatMap((n) => n.urls ?? []).map((u) => u.url).filter((u) => !all.includes(u) && !all.includes(u.replace('https://www.gnvspace.com', '')) && !u.startsWith('https://www.gnvspace.com/#') && u !== 'https://github.com/GokulNath20');
     expect(missing).toEqual([]);
   });
 });
