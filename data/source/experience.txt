@@ -3,10 +3,10 @@ Experience & education
 Mobile Application Developer
 Daikin Malaysia Sdn Bhd · Sungai Buloh
 Jun 2023 – Dec 2026 Full-time
-Built and maintained the Go Daikin and MY Acson React Native IoT apps in production.
+Built and maintained the Go Daikin and MY Acson IoT apps in production.
 Developed and maintained features end to end, including secure sign-in, Bluetooth and Wi-Fi device connectivity, multi-language support, geofencing and push notifications
-Kept both apps current through React Native platform upgrades, maintaining stable builds across iOS, Android and Huawei devices
-Integrated AWS and Firebase backend services, and worked in native Android and iOS code when platform-specific changes are needed
+Kept both apps current through major platform upgrades, maintaining stable builds across iOS, Android and Huawei devices
+Integrated cloud backend services, and handled platform-specific work on Android and iOS
 Built AI prototypes and internal tooling, including an in-app assistant and AI-assisted code review
 Evaluated monitoring and observability tools to improve app reliability
 Maintained CI/CD pipelines and managed releases on the App Store, Google Play and Huawei AppGallery

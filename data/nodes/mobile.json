@@ -97,7 +97,7 @@
     "kind": "Library",
     "cluster": "mobile",
     "importance": 0.45,
-    "description": "Lightweight state management, used in Fintellium and Mobile Maths.",
+    "description": "Lightweight state management, used in Mobile Maths.",
     "evidence": {
       "section": "skills",
       "quote": "Redux · Zustand · Context API"
@@ -253,7 +253,7 @@
     "kind": "Library",
     "cluster": "mobile",
     "importance": 0.35,
-    "description": "Fast on-device storage behind the offline-first data layer.",
+    "description": "Fast on-device storage for offline-first apps.",
     "evidence": {
       "section": "skills",
       "quote": "Offline-first data (MMKV)"

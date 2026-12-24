@@ -6,7 +6,7 @@
     "kind": "Cloud platform",
     "cluster": "cloud",
     "importance": 0.85,
-    "description": "Serverless backends for the Daikin apps, AI environments, and two certifications.",
+    "description": "Serverless backends, AI environments, and two certifications.",
     "evidence": {
       "section": "about",
       "quote": "Backend & cloud Firebase, Supabase, AWS serverless, Node.js & REST APIs"
@@ -110,7 +110,7 @@
     "kind": "Cloud platform",
     "cluster": "cloud",
     "importance": 0.75,
-    "description": "Backend services for the Daikin apps and Mobile Maths.",
+    "description": "Backend services, used in Mobile Maths.",
     "evidence": {
       "section": "skills",
       "quote": "Firebase (Auth, Firestore, RTDB, FCM, Cloud Functions, Remote Config)"
@@ -201,7 +201,7 @@
     "kind": "Cloud platform",
     "cluster": "cloud",
     "importance": 0.7,
-    "description": "The backend for Fintellium.",
+    "description": "Postgres, sign-in and edge functions as a service.",
     "evidence": {
       "section": "skills",
       "quote": "Supabase (Postgres, RLS, Auth, Edge Functions)"

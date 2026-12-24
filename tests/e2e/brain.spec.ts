@@ -68,7 +68,7 @@ test('hovering lights a neuron, clicking opens it', async ({ page }) => {
 test('clicking a connection explains it', async ({ page }) => {
   await open(page, '&mode=projects');
   await settled(page, 'fintellium');
-  const id = 'fintellium~supabase';
+  const id = 'fintellium~offline-first';
   const spot = await page.evaluate((e) => {
     const names = [0.5, 0.45, 0.55, 0.4, 0.6, 0.35, 0.65, 0.3, 0.7];
     for (const t of names) {
@@ -151,7 +151,7 @@ test('dragging rotates, zooming moves closer, reset returns', async ({ page }) =
 });
 
 test('finds a path between two neurons', async ({ page }) => {
-  await open(page, '&node=fintellium');
+  await open(page, '&node=taste-of-tamil-nadu');
   const path = page.getByTestId('path');
   await path.getByRole('combobox').fill('mobile maths');
   await path.getByRole('combobox').press('Enter');
@@ -164,8 +164,8 @@ test('the tour runs from start to finish', async ({ page }) => {
   await open(page);
   await page.getByRole('button', { name: 'Take the tour' }).click();
   const card = page.getByTestId('tour');
-  for (let i = 1; i < 9; i++) {
-    await expect(card).toContainText(`${i} of 9`);
+  for (let i = 1; i < 7; i++) {
+    await expect(card).toContainText(`${i} of 7`);
     await card.getByRole('button', { name: 'Next' }).click();
   }
   await card.getByRole('button', { name: 'Start exploring' }).click();

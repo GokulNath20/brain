@@ -1,6 +1,6 @@
 04 Skills
 What I build with
-From native modules and polished UI to backend services and store releases — the stack I've used across production apps at Daikin, independent projects and my own products. AI skills have their own section below.
+From native modules and polished UI to backend services and store releases — the tools and technologies I work with. AI skills have their own section below.
 Mobile: React Native & native
 React Native
 TypeScript

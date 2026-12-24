@@ -240,7 +240,7 @@
     "kind": "Testing",
     "cluster": "devops",
     "importance": 0.3,
-    "description": "Whole-app tests, used in Fintellium.",
+    "description": "Whole-app tests that run the way a person would use it.",
     "evidence": {
       "section": "skills",
       "quote": "Jest · Maestro · on-device debugging"

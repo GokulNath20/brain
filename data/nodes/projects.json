@@ -27,8 +27,8 @@
       "highlights": [
         "Delivered features end to end, including secure sign-in, indoor environment monitoring, multi-language support, geofencing and push notifications",
         "Built Bluetooth and Wi-Fi connectivity for pairing and controlling air conditioners",
-        "Kept the apps current through React Native platform upgrades, with stable builds across iOS, Android and Huawei devices",
-        "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+        "Kept the apps current through major platform upgrades, with stable builds across iOS, Android and Huawei devices",
+        "Integrated cloud backend services and managed releases on the App Store, Google Play and AppGallery"
       ],
       "status": "In the app stores"
     }
@@ -61,8 +61,8 @@
       "highlights": [
         "Delivered features end to end, including secure sign-in, indoor environment monitoring, multi-language support, geofencing and push notifications",
         "Built Bluetooth and Wi-Fi connectivity for pairing and controlling air conditioners",
-        "Kept the apps current through React Native platform upgrades, with stable builds across iOS, Android and Huawei devices",
-        "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+        "Kept the apps current through major platform upgrades, with stable builds across iOS, Android and Huawei devices",
+        "Integrated cloud backend services and managed releases on the App Store, Google Play and AppGallery"
       ],
       "status": "In the app stores"
     }
@@ -93,7 +93,7 @@
       "area": "mobile",
       "purpose": "Helps people track spending, plan budgets and goals, and ask questions about their finances.",
       "highlights": [
-        "Capture in seconds by voice, receipt scan or keypad, on an offline-first data layer that syncs to Supabase with secure, per-user access",
+        "Capture in seconds by voice, receipt scan or keypad, with offline support and secure, private sync",
         "Budgets that track spending pace, savings goals with monthly targets, six-month cash-flow reports and PDF/CSV export",
         "A 0–100 financial health score, recurring subscription detection and smart notifications for budgets, bills and recaps",
         "In-app Pro subscription with local pricing, 24 languages, multi-currency conversion and biometric unlock"
@@ -362,7 +362,7 @@
       "area": "ai",
       "purpose": "Tested how well a fine-tuned model could power an assistant inside an app.",
       "highlights": [
-        "Explored both on-device and cloud inference on AWS to balance quality and cost"
+        "Explored both on-device and cloud inference to balance quality and cost"
       ]
     }
   },

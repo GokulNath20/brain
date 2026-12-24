@@ -1,39 +1,6 @@
 [
   {
     "source": "go-daikin",
-    "target": "react-native",
-    "type": "uses",
-    "description": "Go Daikin lists React Native in its stack.",
-    "strength": 2,
-    "evidence": {
-      "section": "go-daikin",
-      "quote": "React Native"
-    }
-  },
-  {
-    "source": "go-daikin",
-    "target": "typescript",
-    "type": "uses",
-    "description": "Go Daikin lists TypeScript in its stack.",
-    "strength": 2,
-    "evidence": {
-      "section": "go-daikin",
-      "quote": "TypeScript"
-    }
-  },
-  {
-    "source": "go-daikin",
-    "target": "hms",
-    "type": "uses",
-    "description": "Go Daikin lists Huawei Mobile Services in its stack.",
-    "strength": 2,
-    "evidence": {
-      "section": "go-daikin",
-      "quote": "HMS"
-    }
-  },
-  {
-    "source": "go-daikin",
     "target": "ble",
     "type": "uses",
     "description": "Bluetooth pairs and controls Daikin air conditioners.",
@@ -74,28 +41,6 @@
     "evidence": {
       "section": "go-daikin",
       "quote": "Production IoT app for controlling Daikin air conditioners"
-    }
-  },
-  {
-    "source": "go-daikin",
-    "target": "aws",
-    "type": "uses",
-    "description": "AWS backend services were integrated into the app.",
-    "strength": 3,
-    "evidence": {
-      "section": "go-daikin",
-      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
-    }
-  },
-  {
-    "source": "go-daikin",
-    "target": "firebase",
-    "type": "uses",
-    "description": "Firebase backend services were integrated into the app.",
-    "strength": 3,
-    "evidence": {
-      "section": "go-daikin",
-      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
     }
   },
   {
@@ -155,24 +100,13 @@
   },
   {
     "source": "go-daikin",
-    "target": "rn-upgrades",
-    "type": "applies",
-    "description": "The app was kept current through React Native upgrades.",
-    "strength": 3,
-    "evidence": {
-      "section": "go-daikin",
-      "quote": "Kept the apps current through React Native platform upgrades, with stable builds across iOS, Android and Huawei devices"
-    }
-  },
-  {
-    "source": "go-daikin",
     "target": "app-releases",
     "type": "applies",
     "description": "Releases were managed on the App Store, Google Play and AppGallery.",
     "strength": 3,
     "evidence": {
       "section": "go-daikin",
-      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+      "quote": "Integrated cloud backend services and managed releases on the App Store, Google Play and AppGallery"
     }
   },
   {
@@ -183,7 +117,7 @@
     "strength": 3,
     "evidence": {
       "section": "go-daikin",
-      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+      "quote": "Integrated cloud backend services and managed releases on the App Store, Google Play and AppGallery"
     }
   },
   {
@@ -194,7 +128,7 @@
     "strength": 3,
     "evidence": {
       "section": "go-daikin",
-      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+      "quote": "Integrated cloud backend services and managed releases on the App Store, Google Play and AppGallery"
     }
   },
   {
@@ -205,40 +139,7 @@
     "strength": 3,
     "evidence": {
       "section": "go-daikin",
-      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
-    }
-  },
-  {
-    "source": "my-acson",
-    "target": "react-native",
-    "type": "uses",
-    "description": "MY Acson lists React Native in its stack.",
-    "strength": 2,
-    "evidence": {
-      "section": "my-acson",
-      "quote": "React Native"
-    }
-  },
-  {
-    "source": "my-acson",
-    "target": "typescript",
-    "type": "uses",
-    "description": "MY Acson lists TypeScript in its stack.",
-    "strength": 2,
-    "evidence": {
-      "section": "my-acson",
-      "quote": "TypeScript"
-    }
-  },
-  {
-    "source": "my-acson",
-    "target": "hms",
-    "type": "uses",
-    "description": "MY Acson lists Huawei Mobile Services in its stack.",
-    "strength": 2,
-    "evidence": {
-      "section": "my-acson",
-      "quote": "HMS"
+      "quote": "Integrated cloud backend services and managed releases on the App Store, Google Play and AppGallery"
     }
   },
   {
@@ -287,28 +188,6 @@
   },
   {
     "source": "my-acson",
-    "target": "aws",
-    "type": "uses",
-    "description": "AWS backend services were integrated into the app.",
-    "strength": 3,
-    "evidence": {
-      "section": "my-acson",
-      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
-    }
-  },
-  {
-    "source": "my-acson",
-    "target": "firebase",
-    "type": "uses",
-    "description": "Firebase backend services were integrated into the app.",
-    "strength": 3,
-    "evidence": {
-      "section": "my-acson",
-      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
-    }
-  },
-  {
-    "source": "my-acson",
     "target": "i18n",
     "type": "applies",
     "description": "Multi-language support was delivered end to end.",
@@ -364,24 +243,13 @@
   },
   {
     "source": "my-acson",
-    "target": "rn-upgrades",
-    "type": "applies",
-    "description": "The app was kept current through React Native upgrades.",
-    "strength": 3,
-    "evidence": {
-      "section": "my-acson",
-      "quote": "Kept the apps current through React Native platform upgrades, with stable builds across iOS, Android and Huawei devices"
-    }
-  },
-  {
-    "source": "my-acson",
     "target": "app-releases",
     "type": "applies",
     "description": "Releases were managed on the App Store, Google Play and AppGallery.",
     "strength": 3,
     "evidence": {
       "section": "my-acson",
-      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+      "quote": "Integrated cloud backend services and managed releases on the App Store, Google Play and AppGallery"
     }
   },
   {
@@ -392,7 +260,7 @@
     "strength": 3,
     "evidence": {
       "section": "my-acson",
-      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+      "quote": "Integrated cloud backend services and managed releases on the App Store, Google Play and AppGallery"
     }
   },
   {
@@ -403,7 +271,7 @@
     "strength": 3,
     "evidence": {
       "section": "my-acson",
-      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
+      "quote": "Integrated cloud backend services and managed releases on the App Store, Google Play and AppGallery"
     }
   },
   {
@@ -414,84 +282,18 @@
     "strength": 3,
     "evidence": {
       "section": "my-acson",
-      "quote": "Integrated AWS and Firebase backend services and managed releases on the App Store, Google Play and AppGallery"
-    }
-  },
-  {
-    "source": "fintellium",
-    "target": "react-native",
-    "type": "uses",
-    "description": "Fintellium lists React Native in its stack.",
-    "strength": 2,
-    "evidence": {
-      "section": "fintellium",
-      "quote": "React Native"
-    }
-  },
-  {
-    "source": "fintellium",
-    "target": "typescript",
-    "type": "uses",
-    "description": "Fintellium lists TypeScript in its stack.",
-    "strength": 2,
-    "evidence": {
-      "section": "fintellium",
-      "quote": "TypeScript"
-    }
-  },
-  {
-    "source": "fintellium",
-    "target": "zustand",
-    "type": "uses",
-    "description": "Fintellium lists Zustand in its stack.",
-    "strength": 2,
-    "evidence": {
-      "section": "fintellium",
-      "quote": "Zustand"
-    }
-  },
-  {
-    "source": "fintellium",
-    "target": "mmkv",
-    "type": "uses",
-    "description": "Fintellium lists MMKV in its stack.",
-    "strength": 2,
-    "evidence": {
-      "section": "fintellium",
-      "quote": "MMKV"
-    }
-  },
-  {
-    "source": "fintellium",
-    "target": "maestro",
-    "type": "uses",
-    "description": "Fintellium lists Maestro in its stack.",
-    "strength": 2,
-    "evidence": {
-      "section": "fintellium",
-      "quote": "Maestro"
-    }
-  },
-  {
-    "source": "fintellium",
-    "target": "supabase",
-    "type": "uses",
-    "description": "Data syncs to Supabase with secure, per-user access.",
-    "strength": 3,
-    "evidence": {
-      "section": "fintellium",
-      "quote": "syncs to Supabase with secure, per-user access"
+      "quote": "Integrated cloud backend services and managed releases on the App Store, Google Play and AppGallery"
     }
   },
   {
     "source": "fintellium",
     "target": "offline-first",
     "type": "applies",
-    "description": "The data layer works offline first, then syncs.",
+    "description": "The app works offline, then syncs.",
     "strength": 3,
     "evidence": {
       "section": "fintellium",
-      "quote": "on an offline-first data layer"
+      "quote": "with offline support and secure, private sync"
     }
   },
   {
@@ -1228,18 +1030,7 @@
     "strength": 3,
     "evidence": {
       "section": "ai",
-      "quote": "Explored both on-device and cloud inference on AWS"
-    }
-  },
-  {
-    "source": "custom-llm",
-    "target": "aws",
-    "type": "uses",
-    "description": "Cloud inference was explored on AWS.",
-    "strength": 3,
-    "evidence": {
-      "section": "ai",
-      "quote": "cloud inference on AWS"
+      "quote": "Explored both on-device and cloud inference"
     }
   },
   {
@@ -2735,7 +2526,7 @@
     "strength": 2,
     "evidence": {
       "section": "experience",
-      "quote": "Built and maintained the Go Daikin and MY Acson React Native IoT apps in production"
+      "quote": "Built and maintained the Go Daikin and MY Acson IoT apps in production"
     }
   },
   {
@@ -2746,7 +2537,7 @@
     "strength": 2,
     "evidence": {
       "section": "experience",
-      "quote": "Built and maintained the Go Daikin and MY Acson React Native IoT apps in production"
+      "quote": "Built and maintained the Go Daikin and MY Acson IoT apps in production"
     }
   },
   {
@@ -2813,28 +2604,6 @@
     "evidence": {
       "section": "experience",
       "quote": "managed releases on the App Store, Google Play and Huawei AppGallery"
-    }
-  },
-  {
-    "source": "daikin-role",
-    "target": "native-android",
-    "type": "milestone",
-    "description": "Native Android code was written where needed.",
-    "strength": 2,
-    "evidence": {
-      "section": "experience",
-      "quote": "worked in native Android and iOS code when platform-specific changes are needed"
-    }
-  },
-  {
-    "source": "daikin-role",
-    "target": "native-ios",
-    "type": "milestone",
-    "description": "Native iOS code was written where needed.",
-    "strength": 2,
-    "evidence": {
-      "section": "experience",
-      "quote": "worked in native Android and iOS code when platform-specific changes are needed"
     }
   },
   {

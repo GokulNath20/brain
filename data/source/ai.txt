@@ -16,7 +16,7 @@ Review and test everything the agents write before it ships, so the speed-up nev
 Custom LLM for an in-app assistant
 R&D · Daikin Malaysia
 Fine-tuned a custom language model for an in-app assistant
-Explored both on-device and cloud inference on AWS to balance quality and cost
+Explored both on-device and cloud inference to balance quality and cost
 AI code review proof of concept
 Internal tooling · Daikin Malaysia
 Automated pull-request reviews using Claude on Amazon Bedrock

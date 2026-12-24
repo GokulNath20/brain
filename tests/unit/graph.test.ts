@@ -76,7 +76,7 @@ describe('search', () => {
 
 describe('paths and reach', () => {
   it('finds the shortest real route', () => {
-    const p = shortestPath(graph, index, at('fintellium'), at('mobile-maths'))!;
+    const p = shortestPath(graph, index, at('taste-of-tamil-nadu'), at('mobile-maths'))!;
     expect(p.nodes).toHaveLength(3);
     expect(p.edges.every((e) => graph.edges[e].type !== 'member')).toBe(true);
   });
@@ -97,9 +97,9 @@ describe('highlighting', () => {
   it('focuses a selection, lights its connections and dims the rest', () => {
     const v = look({ selectedNode: at('fintellium') });
     expect(v.nodeLevel[at('fintellium')]).toBeCloseTo(FOCUS);
-    expect(v.nodeLevel[at('supabase')]).toBeCloseTo(LIT);
+    expect(v.nodeLevel[at('offline-first')]).toBeCloseTo(LIT);
     expect(v.nodeLevel[at('blender')]).toBeCloseTo(DIM);
-    expect(v.edgeLevel[edgeAt('fintellium~supabase')]).toBeCloseTo(LIT);
+    expect(v.edgeLevel[edgeAt('fintellium~offline-first')]).toBeCloseTo(LIT);
     expect(v.edgeLevel[edgeAt('kapcai-rush~blender')]).toBeLessThan(DIM);
   });
   it('lights a hovered neuron the same way', () => {
@@ -146,8 +146,8 @@ describe('store', () => {
 describe('tour', () => {
   it('only visits neurons that exist, and only makes claims the data supports', () => {
     for (const step of tour) for (const id of step.nodes) expect(nodeById(id), id).toBeDefined();
-    expect(relationsOf('react-native').filter((r) => r.node.type === 'project')).toHaveLength(nodeById('malamap') ? 7 : 6);
-    for (const [a, b] of [['mobile-maths', 'firebase'], ['fintellium', 'supabase'], ...(nodeById('malamap') ? [['malamap', 'azure']] : []), ['fintellium', 'zustand'], ['mobile-maths', 'zustand'], ['newrll-internship', 'mongodb'], ['glucose-dashboard', 'mongodb'], ['haven', 'custom-physics'], ['ultimate-3d-racing', 'rapier']])
+    expect(relationsOf('react-native').filter((r) => r.node.type === 'project')).toHaveLength(nodeById('malamap') ? 4 : 3);
+    for (const [a, b] of [['mobile-maths', 'firebase'], ...(nodeById('malamap') ? [['malamap', 'azure']] : []), ['newrll-internship', 'mongodb'], ['glucose-dashboard', 'mongodb'], ['haven', 'custom-physics'], ['ultimate-3d-racing', 'rapier']])
       expect(index.edgeAt.has(`${a}~${b}`), `${a} ${b}`).toBe(true);
     const busiest = graph.nodes.filter((n) => n.type !== 'cluster').sort((a, b) => relationsOf(b.id).length - relationsOf(a.id).length)[0];
     expect(busiest.id).toBe('mcp');
